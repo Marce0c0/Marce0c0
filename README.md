@@ -6,12 +6,16 @@
 </div>
 
 <h3>🏁 Project garage · Proyectos del taller</h3>
-<table width="100%" cellpadding="3">
+<table width="100%" cellpadding="4">
   <tbody>
-    <tr align="center">
-      <td width="33%" valign="top"><small>🏎️ TOKYO RUN</small><br><a href="https://github.com/Marce0c0/drift86"><img src="assets/projects/drift86-versus.svg" width="96" alt="Drift 86 project artwork"></a><br><strong><a href="https://github.com/Marce0c0/drift86">Drift 86</a></strong><br><small>Initial D energy. Spicetify mod.</small></td>
-      <td width="33%" valign="top"><small>📡 NETWORK OPS</small><br><a href="https://github.com/Marce0c0/kirochaos-3D"><img src="assets/projects/kirochaos3d-cover.gif" width="96" alt="Kiro Chaos 3D network simulator"></a><br><strong><a href="https://github.com/Marce0c0/kirochaos-3D">Kiro Chaos 3D</a></strong><br><small>Tiny NOC. Big BGP failover.</small></td>
-      <td width="33%" valign="top"><small>☁️ COMMUNITY RECAP</small><br><a href="https://github.com/Marce0c0/AWS-Wrapped"><img src="assets/projects/aws-wrapped-versus.svg" width="96" alt="AWS Wrapped community recap"></a><br><strong><a href="https://github.com/Marce0c0/AWS-Wrapped">AWS Wrapped</a></strong><br><small>AWS Cochabamba, year wrapped.</small></td>
+    <tr>
+      <td valign="middle"><small>🏎️ STAGE 01 · TOKYO RUN</small><br><a href="https://github.com/Marce0c0/drift86"><img align="left" src="assets/projects/drift86-versus.svg" width="72" alt="Drift 86 project artwork"></a><strong><a href="https://github.com/Marce0c0/drift86">Drift 86</a></strong><br><small>Initial D energy, packed into a Spicetify mod.</small></td>
+    </tr>
+    <tr>
+      <td valign="middle"><small>📡 STAGE 02 · NETWORK OPS</small><br><a href="https://github.com/Marce0c0/kirochaos-3D"><img align="left" src="assets/projects/kirochaos3d-cover.gif" width="72" alt="Kiro Chaos 3D network simulator"></a><strong><a href="https://github.com/Marce0c0/kirochaos-3D">Kiro Chaos 3D</a></strong><br><small>Tiny NOC. Big BGP failover on AWS.</small></td>
+    </tr>
+    <tr>
+      <td valign="middle"><small>☁️ STAGE 03 · COMMUNITY RECAP</small><br><a href="https://github.com/Marce0c0/AWS-Wrapped"><img align="left" src="assets/projects/aws-wrapped-versus.svg" width="72" alt="AWS Wrapped community recap"></a><strong><a href="https://github.com/Marce0c0/AWS-Wrapped">AWS Wrapped</a></strong><br><small>A year of AWS Cochabamba, wrapped.</small></td>
     </tr>
   </tbody>
 </table>
