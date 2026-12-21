@@ -41,14 +41,14 @@
   <tbody>
     <tr align="center">
       <td width="25%"><a href="https://www.linkedin.com/in/sammy-marcelo-sivila-sanchez-b1a060335" title="LinkedIn"><img src="assets/icons/linkedin.svg" width="28" height="28" alt="LinkedIn"><br><small>LinkedIn</small></a></td>
-      <td width="25%"><a href="https://cumulo.amplify.app/" title="Cúmulo, cloud community"><img src="assets/icons/cumulo.svg" width="28" height="28" alt="Cúmulo cloud community"><br><small>Cúmulo · Cloud community</small></a></td>
+      <td width="25%"><a href="https://steamcommunity.com/id/Marce0c0/" title="Steam"><img src="assets/icons/steam.svg" width="28" height="28" alt="Steam"><br><small>Steam</small></a></td>
       <td width="25%"><a href="https://builder.aws.com/community/@marce0c0" title="AWS Builder Center"><img src="assets/icons/aws-builder-center.svg" width="28" height="28" alt="AWS Builder Center"><br><small>AWS Builder</small></a></td>
       <td width="25%"><a href="mailto:marcelo7650988@gmail.com" title="Email"><img src="assets/icons/email.svg" width="28" height="28" alt="Email"><br><small>Email</small></a></td>
     </tr>
     <tr align="center">
       <td><a href="https://discord.gg/S5D2USBm" title="Discord"><img src="assets/icons/discord.svg" width="28" height="28" alt="Discord"><br><small>Discord</small></a></td>
       <td><a href="https://www.instagram.com/marcelo_s.00/" title="Instagram"><img src="assets/icons/instagram.svg" width="28" height="28" alt="Instagram"><br><small>Instagram</small></a></td>
-      <td><a href="https://steamcommunity.com/id/Marce0c0/" title="Steam"><img src="assets/icons/steam.svg" width="28" height="28" alt="Steam"><br><small>Steam</small></a></td>
+      <td><a href="https://cumulo.amplify.app/" title="Cúmulo, cloud community"><img src="assets/icons/cumulo.svg" width="28" height="28" alt="Cúmulo cloud community"><br><small>Cúmulo · Cloud community</small></a></td>
       <td><a href="#certificaciones-y-credenciales" title="Certifications and credentials"><img src="assets/icons/credentials.svg" width="28" height="28" alt="Certifications"><br><small>Certifications</small></a></td>
     </tr>
   </tbody>
