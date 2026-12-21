@@ -5,9 +5,7 @@
   <img src="assets/marce0c0.svg" width="720" alt="Retro Metal Slug-inspired night scene with GitHub and AWS signs along the shore.">
 </div>
 
-<p align="center"><strong>Marcelo Sivila</strong> · Systems Engineering student in Cochabamba, Bolivia<br>Building software, cloud projects, and network simulations.</p>
-
-<h3>SELECTED PROJECTS · PROYECTOS DESTACADOS</h3>
+<h3>Selected projects · Proyectos destacados</h3>
 <table width="100%" cellpadding="4">
   <tbody>
     <tr align="center">
@@ -18,18 +16,18 @@
   </tbody>
 </table>
 
-<h3>NOW PLAYING · ESCUCHANDO</h3>
+<h3>Now playing · Escuchando</h3>
 <p align="center">
   <a href="https://spotify-github-profile.kittinanx.com/api/view?uid=sammy321-1993&amp;redirect=true">
     <img alt="What I'm listening to on Spotify" width="320" src="https://spotify-github-profile.kittinanx.com/api/view?uid=sammy321-1993&amp;cover_image=true&amp;theme=spotify-embed&amp;show_offline=false&amp;interchange=false&amp;profanity=false&amp;hide_remaster=true&amp;mode=dark">
   </a>
 </p>
 
-<h3>ABOUT ME · SOBRE MÍ</h3>
+<h3>About me · Sobre mí</h3>
 <p>I study Systems Engineering at <strong>UPDS</strong> in Cochabamba, Bolivia. I learn cloud by building apps, automations, and network simulations, and enjoy sharing what I learn with the community. Away from the keyboard: hardware, my <strong>Honda VTZ250H</strong>, PC gaming, and 80s/90s anime.</p>
 <p><em>Modo entrenamiento: cada repo es un episodio nuevo; el jefe final es la factura cloud.</em></p>
 
-<h3>TECHNOLOGIES &amp; TOOLS · TECNOLOGÍAS Y HERRAMIENTAS</h3>
+<h3>Technologies &amp; tools · Tecnologías y herramientas</h3>
 <ul>
   <li><strong>Development:</strong> JavaScript, TypeScript, React, Next.js, Vite, C#, Rust, Flutter, Spicetify</li>
   <li><strong>Backend &amp; databases:</strong> Node.js, Express, NestJS, Prisma, PostgreSQL, Supabase, MySQL, MongoDB Atlas</li>
@@ -38,7 +36,7 @@
   <li><strong>AI tools:</strong> Antigravity, Kiro, GitHub Copilot, Claude, Groq</li>
 </ul>
 
-<h3>CONNECT · CONTACTO Y COMUNIDAD</h3>
+<h3>Connect · Contacto y comunidad</h3>
 <table width="100%" cellpadding="3">
   <tbody>
     <tr align="center">
@@ -56,7 +54,7 @@
   </tbody>
 </table>
 
-<h3 id="certificaciones-y-credenciales">CERTIFICATIONS &amp; LEARNING · CERTIFICACIONES</h3>
+<h3 id="certificaciones-y-credenciales">Certifications &amp; learning · Certificaciones</h3>
 <table width="100%" cellpadding="3">
   <tbody>
     <tr>
