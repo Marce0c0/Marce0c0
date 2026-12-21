@@ -1,10 +1,6 @@
-<table width="100%" border="1" cellpadding="3">
-  <tbody>
-    <tr>
-      <th align="left"><img src="assets/window-title.svg" width="100%" alt="Marce0c0.exe"></th>
-    </tr>
-    <tr>
-      <td>
+<details open>
+<summary><img src="assets/window-title.svg" width="720" alt="Marce0c0.exe"></summary>
+
 <div align="center">
   <img src="assets/marce0c0.svg" width="720" alt="Marce0c0. Sammy Marcelo Sivila Sanchez, estudiante de Ingeniería de Sistemas en UPDS, Cochabamba, Bolivia. Matriz tecnológica: JavaScript, TypeScript, React, Flutter, Rust, PostgreSQL, Supabase, MongoDB, AWS, Google Cloud, Packet Tracer, Docker, Antigravity, Bedrock, Copilot y Kiro; Microsoft Foundry en desarrollo. Paisaje panorámico animado de Metal Slug con una boya faro y carteles de GitHub y AWS que flotan suavemente con la marea.">
 </div>
@@ -44,25 +40,13 @@
 <p>Systems Engineering student at <strong>UPDS</strong>, Cochabamba, Bolivia. Learning AWS and cloud by building apps, automation and network simulations; aiming for <strong>AWS SBG</strong> and community workshops. Off-screen: hardware, my <strong>Honda VTZ250H</strong>, PC gaming and 80s/90s anime.</p>
 <p><em>Modo entrenamiento: cada repo es un episodio nuevo; el jefe final es la factura cloud.</em></p>
 <h3>TECH MATRIX</h3>
-<table width="100%" cellpadding="4">
-  <tbody>
-    <tr>
-      <td width="50%" valign="top"><small><strong>DEV</strong><br>JavaScript, TypeScript, React, Next.js, Vite, C#, Rust, Flutter, Spicetify</small></td>
-      <td width="50%" valign="top"><small><strong>BACKEND</strong><br>Node.js, Express, NestJS, Prisma, PostgreSQL/Supabase, MySQL, MongoDB Atlas</small></td>
-    </tr>
-    <tr>
-      <td width="50%" valign="top"><small><strong>AWS</strong><br>EC2, Lambda, API Gateway, S3, DynamoDB, CloudFront, Amplify Gen 3, Location, Bedrock, Glue, Athena</small></td>
-      <td width="50%" valign="top"><small><strong>GOOGLE + CI</strong><br>Compute Engine, Vercel, Docker Compose, GitHub Actions</small></td>
-    </tr>
-    <tr>
-      <td width="50%" valign="top"><small><strong>NETWORKS</strong><br>Cisco Packet Tracer, Cisco basics, fiber and BGP failover</small></td>
-      <td width="50%" valign="top"><small><strong>AI + TOOLS</strong><br>AI Studio/Gemini, Foundry, Bedrock, Groq, Claude, Copilot, Antigravity, Kiro</small></td>
-    </tr>
-    <tr>
-      <td colspan="2"><small><strong>COSTS</strong> API tokens/quotas and cloud Free Tier basics.</small></td>
-    </tr>
-  </tbody>
-</table>
+<p><small><strong>DEV</strong> JavaScript, TypeScript, React, Next.js, Vite, C#, Rust, Flutter, Spicetify<br>
+<strong>BACKEND</strong> Node.js, Express, NestJS, Prisma, PostgreSQL/Supabase, MySQL, MongoDB Atlas<br>
+<strong>AWS</strong> EC2, Lambda, API Gateway, S3, DynamoDB, CloudFront, Amplify Gen 3, Location, Bedrock, Glue, Athena<br>
+<strong>GOOGLE + CI</strong> Compute Engine, Vercel, Docker Compose, GitHub Actions<br>
+<strong>NETWORKS</strong> Cisco Packet Tracer, Cisco basics, fiber and BGP failover<br>
+<strong>AI + TOOLS</strong> AI Studio/Gemini, Foundry, Bedrock, Groq, Claude, Copilot, Antigravity, Kiro<br>
+<strong>COSTS</strong> API tokens/quotas and cloud Free Tier basics.</small></p>
 <h3 id="certificaciones-y-credenciales">CERTIFICATIONS · CREDENCIALES</h3>
 <table width="100%" cellpadding="3">
   <tbody>
@@ -86,7 +70,4 @@
     </tr>
   </tbody>
 </table>
-      </td>
-    </tr>
-  </tbody>
-</table>
+</details>
