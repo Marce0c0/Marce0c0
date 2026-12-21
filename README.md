@@ -2,7 +2,7 @@
 <summary><img src="assets/window-title.svg" width="720" alt="Marce0c0.exe"></summary>
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/Marce0c0/Marce0c0/4a9a0e7a70cc6acdd98be2aa333ff598a1ff4de0/assets/marce0c0.svg" width="720" alt="Retro Metal Slug-inspired banner. Current quest: growing the Cúmulo cloud community, shipping web and cloud tools, testing AWS, and simulating BGP networks.">
+  <img src="https://raw.githubusercontent.com/Marce0c0/Marce0c0/ed525d5b557ea5dd59e133b2726aee70a0467b44/assets/marce0c0.svg" width="720" alt="Retro Metal Slug-inspired banner. Current quest: growing the Cúmulo cloud community, shipping web and cloud tools, grinding AWS XP on the road to SBG, and simulating BGP without outages.">
 </div>
 
 <h3>Selected projects · Proyectos destacados</h3>
