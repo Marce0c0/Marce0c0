@@ -1,9 +1,14 @@
+<table width="100%" border="1" cellpadding="8">
+  <tbody>
+    <tr>
+      <th align="left">Marce0c0.exe <small>[ _ ] [ ] [ X ]</small></th>
+    </tr>
+    <tr>
+      <td>
 <div align="center">
-  <img src="assets/marce0c0.svg" width="840" alt="Marce0c0. Sammy Marcelo Sivila Sanchez, estudiante de Ingeniería de Sistemas en UPDS, Cochabamba, Bolivia. Matriz tecnológica: JavaScript, TypeScript, React, Flutter, Rust, PostgreSQL, Supabase, MongoDB, AWS, Google Cloud, Packet Tracer, Docker, Antigravity, Bedrock, Copilot y Kiro; Microsoft Foundry en desarrollo. Paisaje panorámico animado de Metal Slug con una boya faro y carteles de GitHub y AWS que flotan suavemente con la marea.">
+  <img src="assets/marce0c0.svg" width="100%" alt="Marce0c0. Sammy Marcelo Sivila Sanchez, estudiante de Ingeniería de Sistemas en UPDS, Cochabamba, Bolivia. Matriz tecnológica: JavaScript, TypeScript, React, Flutter, Rust, PostgreSQL, Supabase, MongoDB, AWS, Google Cloud, Packet Tracer, Docker, Antigravity, Bedrock, Copilot y Kiro; Microsoft Foundry en desarrollo. Paisaje panorámico animado de Metal Slug con una boya faro y carteles de GitHub y AWS que flotan suavemente con la marea.">
 </div>
-
-## Proyectos destacados
-
+<h2>Proyectos destacados</h2>
 <table width="100%">
   <tbody>
     <tr>
@@ -20,15 +25,13 @@
     </tr>
   </tbody>
 </table>
-
 <p align="center">
   <a href="https://spotify-github-profile.kittinanx.com/api/view?uid=sammy321-1993&amp;redirect=true">
     <img alt="Spotify Now Playing" width="400" src="https://spotify-github-profile.kittinanx.com/api/view?uid=sammy321-1993&amp;cover_image=true&amp;theme=spotify-embed&amp;show_offline=false&amp;interchange=false&amp;profanity=false&amp;hide_remaster=true&amp;mode=dark">
   </a>
 </p>
-
 <div align="center">
-  <table width="840">
+  <table width="100%">
     <caption>AUX CHANNELS <small>08/08 ONLINE</small></caption>
     <tr align="center">
       <td width="25%"><a href="https://www.linkedin.com/in/sammy-marcelo-sivila-sanchez-b1a060335" title="LinkedIn"><img src="assets/icons/linkedin.svg" width="40" height="40" alt="LinkedIn"><br><small>Perfil</small></a></td>
@@ -44,32 +47,22 @@
     </tr>
   </table>
 </div>
-
 <details open>
 <summary>Sobre mí · stack · credenciales</summary>
-
-## Hola, soy Sammy Marcelo Sivila Sanchez
-
-Estudio Ingeniería de Sistemas en la **UPDS**, en Cochabamba, Bolivia. Estoy avanzando en mi camino con **AWS** y me gustaría acercarme a **AWS SBG**, compartir talleres con la comunidad y construir proyectos útiles, desde experimentos pequeños hasta iniciativas más ambiciosas.
-
-Aprendo haciendo: construyo aplicaciones web y móviles, despliegues cloud, automatización, IA y simulaciones de redes. Sigo ampliando mis conocimientos de **Google Cloud**, **Google AI Studio** y **Microsoft Foundry**, con atención a los costes y límites de consumo.
-
-Fuera del teclado, hago proyectos de hardware, restauro y modifico mi **Honda VTZ250H**, juego en PC y veo anime japonés de los 80 y 90.
-
-### Tecnologías y áreas en desarrollo
-
-*Modo entrenamiento: cada repo es un episodio nuevo; el jefe final es la factura cloud.*
-
-**Apps:** JavaScript, TypeScript, React, Next.js, Vite, C#, Rust, Flutter/Dart y extensiones Spicetify<br>
-**Backend y datos:** Node.js, Express, NestJS, Prisma, PostgreSQL/Supabase, MySQL y MongoDB Atlas<br>
-**AWS en proyectos:** EC2, Lambda, API Gateway, S3, DynamoDB, CloudFront, Amplify Gen 3, Amazon Location, Bedrock, Glue y Athena<br>
-**Google Cloud y despliegue:** Compute Engine (VM), Vercel, Docker Compose y GitHub Actions<br>
-**Redes:** Cisco Packet Tracer, fundamentos Cisco, simulación de fibra y failover BGP<br>
-**IA y costes:** Google AI Studio (Gemini), Microsoft Foundry, Amazon Bedrock y Groq Cloud; nociones básicas de consumo y costes de APIs (tokens/cuotas) y Free Tier<br>
-**Herramientas:** Claude, GitHub Copilot, Antigravity y Kiro IDE
-
-### Certificaciones y credenciales
-
+<h2>Hola, soy Sammy Marcelo Sivila Sanchez</h2>
+<p>Estudio Ingeniería de Sistemas en la <strong>UPDS</strong>, en Cochabamba, Bolivia. Estoy avanzando en mi camino con <strong>AWS</strong> y me gustaría acercarme a <strong>AWS SBG</strong>, compartir talleres con la comunidad y construir proyectos útiles, desde experimentos pequeños hasta iniciativas más ambiciosas.</p>
+<p>Aprendo haciendo: construyo aplicaciones web y móviles, despliegues cloud, automatización, IA y simulaciones de redes. Sigo ampliando mis conocimientos de <strong>Google Cloud</strong>, <strong>Google AI Studio</strong> y <strong>Microsoft Foundry</strong>, con atención a los costes y límites de consumo.</p>
+<p>Fuera del teclado, hago proyectos de hardware, restauro y modifico mi <strong>Honda VTZ250H</strong>, juego en PC y veo anime japonés de los 80 y 90.</p>
+<h3>Tecnologías y áreas en desarrollo</h3>
+<p><em>Modo entrenamiento: cada repo es un episodio nuevo; el jefe final es la factura cloud.</em></p>
+<p><strong>Apps:</strong> JavaScript, TypeScript, React, Next.js, Vite, C#, Rust, Flutter/Dart y extensiones Spicetify<br>
+<strong>Backend y datos:</strong> Node.js, Express, NestJS, Prisma, PostgreSQL/Supabase, MySQL y MongoDB Atlas<br>
+<strong>AWS en proyectos:</strong> EC2, Lambda, API Gateway, S3, DynamoDB, CloudFront, Amplify Gen 3, Amazon Location, Bedrock, Glue y Athena<br>
+<strong>Google Cloud y despliegue:</strong> Compute Engine (VM), Vercel, Docker Compose y GitHub Actions<br>
+<strong>Redes:</strong> Cisco Packet Tracer, fundamentos Cisco, simulación de fibra y failover BGP<br>
+<strong>IA y costes:</strong> Google AI Studio (Gemini), Microsoft Foundry, Amazon Bedrock y Groq Cloud; nociones básicas de consumo y costes de APIs (tokens/cuotas) y Free Tier<br>
+<strong>Herramientas:</strong> Claude, GitHub Copilot, Antigravity y Kiro IDE</p>
+<h3 id="certificaciones-y-credenciales">Certificaciones y credenciales</h3>
 <table class="certification-grid" width="100%" align="left" cellpadding="4">
   <tbody>
     <tr>
@@ -96,5 +89,8 @@ Fuera del teclado, hago proyectos de hardware, restauro y modifico mi **Honda VT
     </tr>
   </tbody>
 </table>
-
 </details>
+      </td>
+    </tr>
+  </tbody>
+</table>
