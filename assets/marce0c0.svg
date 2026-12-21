@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="840" height="500" viewBox="0 0 840 500" role="img" aria-labelledby="title desc">
   <title id="title">PROFILE.DAT — Marce0c0</title>
-  <desc id="desc">Marce0c0, a Systems Engineering student in Cochabamba, Bolivia. Current quest: growing the Cúmulo cloud community, shipping web apps and cloud tools, testing AWS before the bill hits, and simulating BGP networks. Animated retro Metal Slug-inspired scene with GitHub and AWS signs along the shore.</desc>
+  <desc id="desc">Marce0c0, a Systems Engineering student in Cochabamba, Bolivia. Current quest: growing the Cúmulo cloud community, shipping web apps and cloud tools, grinding AWS XP on the road to SBG, and simulating BGP without outages. Animated retro Metal Slug-inspired scene with GitHub and AWS signs along the shore.</desc>
   <defs>
     <clipPath id="aws-smile-clip">
       <rect class="aws-sweep" x="360" y="207" width="37" height="13"/>
@@ -263,7 +263,7 @@
       <path d="M18 415h3v8h-3zM18 435h3v8h-3zM18 455h3v8h-3zM18 475h3v8h-3z" fill="#ff7a28"/>
       <text x="30" y="422">Growing Cúmulo's cloud community</text>
       <text x="30" y="442">Shipping web apps &amp; cloud tools</text>
-      <text x="30" y="462">Testing AWS before the bill hits</text>
+      <text x="30" y="462">Grinding AWS XP on the road to SBG</text>
       <text x="30" y="482">Simulating BGP, not outages</text>
     </g>
     <g font-size="13.5">
