@@ -75,23 +75,23 @@ Fuera del teclado, hago proyectos de hardware, restauro y modifico mi **Honda VT
     <tr>
       <td width="25%" valign="middle" align="left">
         <a href="https://www.credly.com/badges/2c46136c-d331-478e-8b37-2ed70bd5b1f7/public_url"><img src="https://images.credly.com/size/150x150/images/082c8d0c-5232-4597-b6c4-6bebcc4f3046/blob" width="56" height="56" align="center" alt="Insignia AI Skills Fest 2026 de Microsoft"></a><br>
-        <p align="justify"><strong><a href="https://www.credly.com/badges/2c46136c-d331-478e-8b37-2ed70bd5b1f7/public_url">AI Skills Fest 2026</a></strong><br>
-        <small>Microsoft</small></p>
+        <strong><a href="https://www.credly.com/badges/2c46136c-d331-478e-8b37-2ed70bd5b1f7/public_url">AI Skills Fest 2026</a></strong><br>
+        <small>Microsoft</small>
       </td>
       <td width="25%" valign="middle" align="left">
         <a href="https://learn.microsoft.com/api/credentials/share/es-es/Marcelo-Sivila-00/35A50D0D49928B52?sharingId=DED0808608851FC2"><img src="https://learn.microsoft.com/en-us/media/profile/zero-state-applied-skills.svg?branch=main" width="56" height="56" align="center" alt="Insignia Microsoft Applied Skills"></a><br>
-        <p align="justify"><strong><a href="https://learn.microsoft.com/api/credentials/share/es-es/Marcelo-Sivila-00/35A50D0D49928B52?sharingId=DED0808608851FC2" title="Get started developing agents in Microsoft Foundry">Microsoft Foundry Agents</a></strong><br>
-        <small>Microsoft Learn</small></p>
+        <strong><a href="https://learn.microsoft.com/api/credentials/share/es-es/Marcelo-Sivila-00/35A50D0D49928B52?sharingId=DED0808608851FC2" title="Get started developing agents in Microsoft Foundry">Microsoft Foundry Agents</a></strong><br>
+        <small>Microsoft Learn</small>
       </td>
       <td width="25%" valign="middle" align="left">
         <a href="https://www.credly.com/badges/62225eb0-b410-4148-ba68-1e5db8b7527b/public_url"><img src="https://images.credly.com/size/150x150/images/5bdd6a39-3e03-4444-9510-ecff80c9ce79/image.png" width="56" height="56" align="center" alt="Insignia Networking Basics de Cisco"></a><br>
-        <p align="justify"><strong><a href="https://www.credly.com/badges/62225eb0-b410-4148-ba68-1e5db8b7527b/public_url">Networking Basics</a></strong><br>
-        <small>Cisco</small></p>
+        <strong><a href="https://www.credly.com/badges/62225eb0-b410-4148-ba68-1e5db8b7527b/public_url">Networking Basics</a></strong><br>
+        <small>Cisco</small>
       </td>
       <td width="25%" valign="middle" align="left">
         <a href="https://learn.microsoft.com/api/credentials/share/es-es/Marcelo-Sivila-00/AC0D7AEA967D121D?sharingId=DED0808608851FC2"><img src="https://learn.microsoft.com/en-us/media/profile/zero-state-applied-skills.svg?branch=main" width="56" height="56" align="center" alt="Insignia Microsoft Applied Skills"></a><br>
-        <p align="justify"><strong><a href="https://learn.microsoft.com/api/credentials/share/es-es/Marcelo-Sivila-00/AC0D7AEA967D121D?sharingId=DED0808608851FC2" title="Generate reports with AI research agents">AI Research Agents</a></strong><br>
-        <small>Microsoft Learn</small></p>
+        <strong><a href="https://learn.microsoft.com/api/credentials/share/es-es/Marcelo-Sivila-00/AC0D7AEA967D121D?sharingId=DED0808608851FC2" title="Generate reports with AI research agents">AI Research Agents</a></strong><br>
+        <small>Microsoft Learn</small>
       </td>
     </tr>
   </tbody>
