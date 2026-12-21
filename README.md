@@ -1,76 +1,100 @@
 <div align="center">
-  <img src="https://i.postimg.cc/Ghs7vf8f/upscalemedia-transformed-(3).jpg" alt="Banner Modificado" width="100%" />
+  <img src="assets/marce0c0.svg" width="840" alt="Marce0c0. Sammy Marcelo Sivila Sanchez, estudiante de Ingeniería de Sistemas en UPDS, Cochabamba, Bolivia. Matriz tecnológica: JavaScript, TypeScript, React, Flutter, Rust, PostgreSQL, Supabase, MongoDB, AWS, Google Cloud, Packet Tracer, Docker, Antigravity, Bedrock, Copilot y Kiro; Microsoft Foundry en desarrollo. Paisaje panorámico animado de Metal Slug con una boya faro y carteles de GitHub y AWS que flotan suavemente con la marea.">
 </div>
 
-<br>
-
-Hello! 👋 I am **Sammy Marcelo Sivila Sanchez**, a Systems Engineering student at **UPDS** in **Cochabamba, Bolivia**. I am passionate about software development, database modeling, and corporate network architecture design. In my spare time, I enjoy hardware projects, restore/modifying my Honda VTZ250H motorcycle, PC gaming, and watching a bit of anime, the ones from the 80s/90s are my favorites.
-
-### 🏆 Certifications & Badges (*Click on them to view them*)
+## Proyectos destacados
 
 <table width="100%">
-  <tr align="center">
-    <!-- Credly: Microsoft: AI Skills Fest 2026 -->
-    <td width="50%" valign="top">
-      <a href="https://www.credly.com/badges/2c46136c-d331-478e-8b37-2ed70bd5b1f7/public_url" target="_blank">
-        <img src="https://images.credly.com/size/150x150/images/082c8d0c-5232-4597-b6c4-6bebcc4f3046/blob" alt="Microsoft Certification" width="110" height="110" />
-      </a>
-      <br><br><b>AI Skills Fest<br>2026</b>
-    </td>
-    <!-- Microsoft Learn: Get started developing agents in Microsoft Foundry -->
-    <td width="50%" valign="top">
-      <a href="https://learn.microsoft.com/api/credentials/share/es-es/Marcelo-Sivila-00/35A50D0D49928B52?sharingId=DED0808608851FC2" target="_blank">
-        <img src="https://learn.microsoft.com/en-us/media/profile/zero-state-applied-skills.svg?branch=main" alt="Microsoft Applied Skills" width="110" height="110" />
-      </a>
-      <br><br><b>Get started developing<br>agents in Foundry</b>
-    </td>
-  </tr>
-  <tr align="center">
-    <!-- Credly: Cisco: Networking Basics -->
-    <td width="50%" valign="top">
-      <a href="https://www.credly.com/badges/62225eb0-b410-4148-ba68-1e5db8b7527b/public_url" target="_blank">
-        <img src="https://images.credly.com/size/150x150/images/5bdd6a39-3e03-4444-9510-ecff80c9ce79/image.png" alt="Cisco Certification" width="110" height="110" />
-      </a>
-      <br><br><b>Networking<br>Basics</b>
-    </td>
-    <!-- Microsoft Learn: Generate reports with AI research agents -->
-    <td width="50%" valign="top">
-      <a href="https://learn.microsoft.com/api/credentials/share/es-es/Marcelo-Sivila-00/AC0D7AEA967D121D?sharingId=DED0808608851FC2" target="_blank">
-        <img src="https://learn.microsoft.com/en-us/media/profile/zero-state-applied-skills.svg?branch=main" alt="Microsoft Applied Skills" width="110" height="110" />
-      </a>
-      <br><br><b>Generate reports with<br>AI research agents</b>
-    </td>
-  </tr>
+  <tbody>
+    <tr>
+      <td width="42%" align="center"><a href="https://github.com/Marce0c0/drift86"><img src="assets/projects/drift86-versus.svg" width="320" alt="Portada de Drift 86 con su GIF original, dentro de un marco de cel de anime retro con micromovimientos"></a></td>
+      <td><strong><a href="https://github.com/Marce0c0/drift86">Drift 86</a></strong><br>Un AE86 convertido en una seekbar interactiva para Spicetify. Derrape nocturno contra el ritmo del mixtape.</td>
+    </tr>
+    <tr>
+      <td width="42%" align="center"><a href="https://github.com/Marce0c0/kirochaos-3D"><img src="assets/projects/kirochaos3d-cover.gif" width="320" alt="Portada nueva de Kiro Chaos 3D con el planeta, una llama animada y marco de cel anime retro"></a></td>
+      <td><strong><a href="https://github.com/Marce0c0/kirochaos-3D">Kiro Chaos 3D</a></strong><br>Simulador NOC 3D: rutas BGP estables contra fallos de fibra, failover y servicios AWS.</td>
+    </tr>
+    <tr>
+      <td width="42%" align="center"><a href="https://github.com/Marce0c0/AWS-Wrapped"><img src="assets/projects/aws-wrapped-versus.svg" width="320" alt="Portada de AWS Wrapped 2026 con un recorte ampliado del lado izquierdo del hero original dentro de un marco de cel de anime retro"></a></td>
+      <td><strong><a href="https://github.com/Marce0c0/AWS-Wrapped">AWS Wrapped 2026</a></strong><br>Un resumen anual de la comunidad AWS User Group Cochabamba, contado con humor a través de sus servicios cloud.</td>
+    </tr>
+  </tbody>
 </table>
 
-<br>
-
-### 🛠️ Tech Stack & Tools
-
-<p align="left">
-  <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white" alt="AWS" />
-  <img src="https://img.shields.io/badge/AWS_SBG-FF9900?style=for-the-badge&logo=amazon-aws&logoColor=white" alt="AWS SBG" />
-  <img src="https://img.shields.io/badge/VS%20Code-0078D4?style=for-the-badge&logo=visual%20studio%20code&logoColor=white" alt="VS Code" />
-  <img src="https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=c-sharp&logoColor=white" alt="C#" />
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
-  <img src="https://img.shields.io/badge/MySQL-00000F?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
-  <img src="https://img.shields.io/badge/SQL-025E8C?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQL" />
-  <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white" alt="Supabase" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-  <img src="https://img.shields.io/badge/Google_Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Gemini" />
-  <img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=anthropic&logoColor=white" alt="Claude" />
-  <img src="https://img.shields.io/badge/GitHub_Copilot-000000?style=for-the-badge&logo=githubcopilot&logoColor=white" alt="GitHub Copilot" />
-  <img src="https://img.shields.io/badge/Microsoft_Learn_Student_Ambassador-0078D4?style=for-the-badge&logo=microsoft&logoColor=white" alt="MLSA" />
-  <img src="https://img.shields.io/badge/Cisco-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white" alt="Cisco" />
+<p align="center">
+  <a href="https://spotify-github-profile.kittinanx.com/api/view?uid=sammy321-1993&amp;redirect=true">
+    <img alt="Spotify Now Playing" width="400" src="https://spotify-github-profile.kittinanx.com/api/view?uid=sammy321-1993&amp;cover_image=true&amp;theme=spotify-embed&amp;show_offline=false&amp;interchange=false&amp;profanity=false&amp;hide_remaster=true&amp;mode=dark">
+  </a>
 </p>
 
-### 📡 Social Networks
-
-<div align="left">
-  <a href="https://www.linkedin.com/in/sammy-marcelo-sivila-sanchez-b1a060335"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://builder.aws.com/community/@marce0c0"><img src="https://img.shields.io/badge/AWS_Builder-FF9900?style=for-the-badge&logo=amazon-aws&logoColor=white" alt="AWS Builder" /></a>
-  <a href="mailto:marcelo7650988@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://www.instagram.com/marcelo_s.00/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
-  <a href="https://steamcommunity.com/id/Marce0c0/"><img src="https://img.shields.io/badge/Steam-000000?style=for-the-badge&logo=steam&logoColor=white" alt="Steam" /></a>
-  <a href="https://discord.gg/S5D2USBm"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+<div align="center">
+  <table width="840">
+    <caption>AUX CHANNELS <small>08/08 ONLINE</small></caption>
+    <tr align="center">
+      <td width="25%"><a href="https://www.linkedin.com/in/sammy-marcelo-sivila-sanchez-b1a060335" title="LinkedIn"><img src="assets/icons/linkedin.svg" width="40" height="40" alt="LinkedIn"><br><small>Perfil</small></a></td>
+      <td width="25%"><a href="https://cumulo.amplify.app/" title="Cúmulo — comunidad cloud"><img src="assets/icons/cumulo.svg" width="40" height="40" alt="Cúmulo, comunidad cloud"><br><small>Cúmulo</small></a></td>
+      <td width="25%"><a href="https://builder.aws.com/community/@marce0c0" title="AWS Builder Center"><img src="assets/icons/aws-builder-center.svg" width="40" height="40" alt="AWS Builder Center"><br><small>Comunidad AWS</small></a></td>
+      <td width="25%"><a href="mailto:marcelo7650988@gmail.com" title="Correo"><img src="assets/icons/email.svg" width="40" height="40" alt="Correo"><br><small>Contacto</small></a></td>
+    </tr>
+    <tr align="center">
+      <td><a href="https://discord.gg/S5D2USBm" title="Discord"><img src="assets/icons/discord.svg" width="40" height="40" alt="Discord"><br><small>Comunidad</small></a></td>
+      <td><a href="https://www.instagram.com/marcelo_s.00/" title="Instagram"><img src="assets/icons/instagram.svg" width="40" height="40" alt="Instagram"><br><small>Fotos</small></a></td>
+      <td><a href="https://steamcommunity.com/id/Marce0c0/" title="Steam"><img src="assets/icons/steam.svg" width="40" height="40" alt="Steam"><br><small>Juegos</small></a></td>
+      <td><a href="#certificaciones-y-credenciales" title="Credenciales"><img src="assets/icons/credentials.svg" width="40" height="40" alt="Credenciales"><br><small>Certificados</small></a></td>
+    </tr>
+  </table>
 </div>
+
+<details open>
+<summary>Sobre mí · stack · credenciales</summary>
+
+## Hola, soy Sammy Marcelo Sivila Sanchez
+
+Estudio Ingeniería de Sistemas en la **UPDS**, en Cochabamba, Bolivia. Estoy avanzando en mi camino con **AWS** y me gustaría acercarme a **AWS SBG**, compartir talleres con la comunidad y construir proyectos útiles, desde experimentos pequeños hasta iniciativas más ambiciosas.
+
+Aprendo haciendo: construyo aplicaciones web y móviles, despliegues cloud, automatización, IA y simulaciones de redes. Sigo ampliando mis conocimientos de **Google Cloud**, **Google AI Studio** y **Microsoft Foundry**, con atención a los costes y límites de consumo.
+
+Fuera del teclado, hago proyectos de hardware, restauro y modifico mi **Honda VTZ250H**, juego en PC y veo anime japonés de los 80 y 90.
+
+### Tecnologías y áreas en desarrollo
+
+*Modo entrenamiento: cada repo es un episodio nuevo; el jefe final es la factura cloud.*
+
+**Apps:** JavaScript, TypeScript, React, Next.js, Vite, C#, Rust, Flutter/Dart y extensiones Spicetify<br>
+**Backend y datos:** Node.js, Express, NestJS, Prisma, PostgreSQL/Supabase, MySQL y MongoDB Atlas<br>
+**AWS en proyectos:** EC2, Lambda, API Gateway, S3, DynamoDB, CloudFront, Amplify Gen 3, Amazon Location, Bedrock, Glue y Athena<br>
+**Google Cloud y despliegue:** Compute Engine (VM), Vercel, Docker Compose y GitHub Actions<br>
+**Redes:** Cisco Packet Tracer, fundamentos Cisco, simulación de fibra y failover BGP<br>
+**IA y costes:** Google AI Studio (Gemini), Microsoft Foundry, Amazon Bedrock y Groq Cloud; nociones básicas de consumo y costes de APIs (tokens/cuotas) y Free Tier<br>
+**Herramientas:** Claude, GitHub Copilot, Antigravity y Kiro IDE
+
+### Certificaciones y credenciales
+
+<table class="certification-grid" width="100%" align="left" cellpadding="4">
+  <tbody>
+    <tr>
+      <td width="25%" valign="middle" align="left">
+        <a href="https://www.credly.com/badges/2c46136c-d331-478e-8b37-2ed70bd5b1f7/public_url"><img src="https://images.credly.com/size/150x150/images/082c8d0c-5232-4597-b6c4-6bebcc4f3046/blob" width="56" height="56" align="center" alt="Insignia AI Skills Fest 2026 de Microsoft"></a><br>
+        <p align="justify"><strong><a href="https://www.credly.com/badges/2c46136c-d331-478e-8b37-2ed70bd5b1f7/public_url">AI Skills Fest 2026</a></strong><br>
+        <small>Microsoft</small></p>
+      </td>
+      <td width="25%" valign="middle" align="left">
+        <a href="https://learn.microsoft.com/api/credentials/share/es-es/Marcelo-Sivila-00/35A50D0D49928B52?sharingId=DED0808608851FC2"><img src="https://learn.microsoft.com/en-us/media/profile/zero-state-applied-skills.svg?branch=main" width="56" height="56" align="center" alt="Insignia Microsoft Applied Skills"></a><br>
+        <p align="justify"><strong><a href="https://learn.microsoft.com/api/credentials/share/es-es/Marcelo-Sivila-00/35A50D0D49928B52?sharingId=DED0808608851FC2" title="Get started developing agents in Microsoft Foundry">Microsoft Foundry Agents</a></strong><br>
+        <small>Microsoft Learn</small></p>
+      </td>
+      <td width="25%" valign="middle" align="left">
+        <a href="https://www.credly.com/badges/62225eb0-b410-4148-ba68-1e5db8b7527b/public_url"><img src="https://images.credly.com/size/150x150/images/5bdd6a39-3e03-4444-9510-ecff80c9ce79/image.png" width="56" height="56" align="center" alt="Insignia Networking Basics de Cisco"></a><br>
+        <p align="justify"><strong><a href="https://www.credly.com/badges/62225eb0-b410-4148-ba68-1e5db8b7527b/public_url">Networking Basics</a></strong><br>
+        <small>Cisco</small></p>
+      </td>
+      <td width="25%" valign="middle" align="left">
+        <a href="https://learn.microsoft.com/api/credentials/share/es-es/Marcelo-Sivila-00/AC0D7AEA967D121D?sharingId=DED0808608851FC2"><img src="https://learn.microsoft.com/en-us/media/profile/zero-state-applied-skills.svg?branch=main" width="56" height="56" align="center" alt="Insignia Microsoft Applied Skills"></a><br>
+        <p align="justify"><strong><a href="https://learn.microsoft.com/api/credentials/share/es-es/Marcelo-Sivila-00/AC0D7AEA967D121D?sharingId=DED0808608851FC2" title="Generate reports with AI research agents">AI Research Agents</a></strong><br>
+        <small>Microsoft Learn</small></p>
+      </td>
+    </tr>
+  </tbody>
+</table>
+
+</details>

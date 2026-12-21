@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 24 24" role="img" aria-labelledby="title" shape-rendering="crispEdges">
+  <title id="title">Correo</title>
+  <defs><pattern id="pixels" width="2" height="2" patternUnits="userSpaceOnUse"><rect width="1.7" height="1.7" fill="#6FC9D6"/></pattern></defs>
+  <path d="M2 5h20v14H2z" fill="url(#pixels)"/><path d="M4 7l8 7 8-7" fill="none" stroke="#111520" stroke-width="2" stroke-linecap="square" shape-rendering="crispEdges"/>
+</svg>
