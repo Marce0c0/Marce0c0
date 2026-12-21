@@ -2,7 +2,7 @@
 <summary><img src="assets/window-title.svg" width="720" alt="Marce0c0.exe"></summary>
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/Marce0c0/Marce0c0/ed525d5b557ea5dd59e133b2726aee70a0467b44/assets/marce0c0.svg" width="720" alt="Retro Metal Slug-inspired banner. Current quest: growing the Cúmulo cloud community, shipping web and cloud tools, grinding AWS XP on the road to SBG, and simulating BGP without outages.">
+  <img src="https://raw.githubusercontent.com/Marce0c0/Marce0c0/c5f906b83cc2d834224fb0586efc3c2d82d36fe7/assets/marce0c0.svg" width="720" alt="Retro Metal Slug banner with the animated sprite zoomed out. Current quest: growing the Cúmulo cloud community, shipping web and cloud tools, grinding AWS XP on the road to SBG, and simulating BGP without outages.">
 </div>
 
 <h3>🏁 Project garage · Proyectos del taller</h3>
@@ -42,8 +42,8 @@
 
 <h3>📻 Crew radio · Contacto y comunidad</h3>
 <p><strong>Cloud crew:</strong> <a href="https://cumulo.amplify.app/">☁️ Cúmulo community</a> · <a href="https://builder.aws.com/community/@marce0c0">🛠️ AWS Builder Center</a></p>
-<p><strong>Find me:</strong> <a href="https://www.linkedin.com/in/sammy-marcelo-sivila-sanchez-b1a060335">LinkedIn</a> · <a href="https://discord.gg/S5D2USBm">Discord</a> · <a href="https://www.instagram.com/marcelo_s.00/">Instagram</a> · <a href="https://steamcommunity.com/id/Marce0c0/">Steam</a></p>
-<p><strong>Got a project?</strong> <a href="mailto:marcelo7650988@gmail.com">Send me a message</a> · <a href="#certificaciones-y-credenciales">View my mission patches</a></p>
+<p><strong>Find me:</strong> <a href="https://www.linkedin.com/in/sammy-marcelo-sivila-sanchez-b1a060335">LinkedIn</a> · <a href="https://discord.com/users/276134244428939265">Discord</a> · <a href="https://www.instagram.com/marcelo_s.00/">Instagram</a> · <a href="https://steamcommunity.com/id/Marce0c0/">Steam</a></p>
+<p><strong>Got a project?</strong> <a href="mailto:110209630+Marce0c0@users.noreply.github.com">Email me via GitHub</a></p>
 
 <h3 id="certificaciones-y-credenciales">🎖️ Mission patches · Certificaciones</h3>
 <table width="100%" cellpadding="3">
