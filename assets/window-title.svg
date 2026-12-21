@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="32" viewBox="0 0 840 32" role="img" aria-labelledby="title">
+  <title id="title">Marce0c0.exe</title>
+  <path fill="#c6d34a" d="M0 0h840v32H0z"/>
+  <path fill="#eff58c" d="M0 0h840v2H0zM0 0h2v32H0z"/>
+  <path fill="#626b2b" d="M0 30h840v2H0zM838 0h2v32h-2z"/>
+  <path fill="#11150d" d="M8 7h18v18H8z"/>
+  <path fill="#d9e64c" d="m12 11 5 5-5 5v-3l2-2-2-2zm7 8h4v2h-4z"/>
+  <text x="34" y="21" fill="#171a12" font-family="monospace" font-size="15" font-weight="700">MARCE0C0.EXE</text>
+  <g fill="#171a12">
+    <path d="M761 10h17v2h-17z"/>
+    <path d="M787 8h17v16h-17zm2 2v12h13V10z" fill-rule="evenodd"/>
+    <path d="m814 10 2-2 6 6 6-6 2 2-6 6 6 6-2 2-6-6-6 6-2-2 6-6z"/>
+  </g>
+</svg>
