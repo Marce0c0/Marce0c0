@@ -2,7 +2,7 @@
 <summary><img src="assets/window-title.svg" width="720" alt="Marce0c0.exe"></summary>
 
 <div align="center">
-  <img src="assets/marce0c0.svg" width="720" alt="Retro Metal Slug-inspired night scene with GitHub and AWS signs along the shore.">
+  <img src="https://raw.githubusercontent.com/Marce0c0/Marce0c0/4a9a0e7a70cc6acdd98be2aa333ff598a1ff4de0/assets/marce0c0.svg" width="720" alt="Retro Metal Slug-inspired banner. Current quest: growing the Cúmulo cloud community, shipping web and cloud tools, testing AWS, and simulating BGP networks.">
 </div>
 
 <h3>Selected projects · Proyectos destacados</h3>
