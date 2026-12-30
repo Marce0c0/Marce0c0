@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="26" viewBox="0 0 840 26" role="img" aria-label="Project Garage status bar" shape-rendering="crispEdges">
+  <rect x="0" y="0" width="840" height="26" fill="#0054E3"/>
+  <rect x="0.5" y="0" width="839" height="25.5" fill="none" stroke="#001E7A" stroke-width="1"/>
+  <rect x="3" y="0" width="834" height="23" fill="#ECE9D8"/>
+  <path d="M3 0h834" stroke="#ACA899" stroke-width="1"/>
+  <path d="M3 1h834" stroke="#FFFFFF" stroke-width="1"/>
+  <rect x="7" y="4" width="210" height="16" fill="none" stroke="#ACA899" stroke-width="1"/>
+  <text x="14" y="15.5" fill="#222222" font-family="Tahoma, Verdana, sans-serif" font-size="10.5">3 projects loaded</text>
+  <rect x="221" y="4" width="445" height="16" fill="none" stroke="#ACA899" stroke-width="1"/>
+  <text x="229" y="15.5" fill="#222222" font-family="Tahoma, Verdana, sans-serif" font-size="10.5">Spicetify · 3D BGP Simulator · AWS Community</text>
+  <rect x="670" y="4" width="163" height="16" fill="none" stroke="#ACA899" stroke-width="1"/>
+  <text x="678" y="15.5" fill="#222222" font-family="Tahoma, Verdana, sans-serif" font-size="10.5">Local Disk (C:)</text>
+  <path d="M827 17h2v2h-2zm-4 0h2v2h-2zm-4 0h2v2h-2zm8-4h2v2h-2zm-4 0h2v2h-2zm4-4h2v2h-2z" fill="#8C897B"/>
+</svg>
