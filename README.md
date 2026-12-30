@@ -5,16 +5,8 @@
 <br>
 
 <div align="center">
-  <a href="https://github.com/Marce0c0?tab=repositories">
-    <img src="assets/xp/projects-window.svg" width="840" alt="Project Garage — Featured Builds: Drift 86, Kiro Chaos 3D, and AWS Wrapped">
-  </a>
+  <a href="https://github.com/Marce0c0?tab=repositories"><img src="assets/xp/projects-top.svg" width="840" alt="Project Garage — Featured Builds"></a><a href="https://github.com/Marce0c0/drift86"><img src="assets/xp/projects-drift86.svg" width="840" alt="Drift 86 — Initial D AE86 drifting seekbar for Spicetify"></a><a href="https://github.com/Marce0c0/kirochaos-3D"><img src="assets/xp/projects-kirochaos.svg" width="840" alt="Kiro Chaos 3D — Interactive 3D NOC BGP failover simulator"></a><a href="https://github.com/Marce0c0/AWS-Wrapped"><img src="assets/xp/projects-awswrapped.svg" width="840" alt="AWS Wrapped — Year-in-review recap for AWS User Group Cochabamba"></a><img src="assets/xp/projects-bot.svg" width="840" alt="3 featured builds loaded">
 </div>
-<p align="center">
-  <sub><code>OPEN REPO</code> &nbsp;
-  <a href="https://github.com/Marce0c0/drift86"><strong>Drift 86</strong></a> ·
-  <a href="https://github.com/Marce0c0/kirochaos-3D"><strong>Kiro Chaos 3D</strong></a> ·
-  <a href="https://github.com/Marce0c0/AWS-Wrapped"><strong>AWS Wrapped</strong></a></sub>
-</p>
 
 <div align="center">
   <img src="assets/xp/about-window.svg" width="840" alt="System Properties — Profile and Engineering Stack across Cloud, Networks, Full-Stack, Data Modeling, and AI Tooling">
@@ -50,7 +42,7 @@
 </div>
 
 <details open>
-<summary><img src="assets/xp/radio.svg" width="840" alt="Crew Radio &amp; Audio — Links, Community &amp; Spotify"></summary>
+<summary><img src="assets/xp/radio.svg" width="840" alt="Links &amp; Media Player — Community, Social &amp; Spotify"></summary>
 
 <p align="center">
   <code>CLOUD CREW</code> &nbsp;
@@ -77,7 +69,7 @@
 </div>
 
 <details>
-<summary align="center"><img src="assets/xp/bsod-trigger.svg" width="360" alt="DO_NOT_OPEN.exe — aws_nat_gateway.exe"></summary>
+<summary align="center"><code>DO_NOT_OPEN.exe — aws_nat_gateway.exe</code></summary>
 <br>
 <div align="center">
   <img src="assets/xp/bsod.svg" width="840" alt="Windows XP Blue Screen of Death — STOP: 0x00000AWS UNEXPECTED_NAT_GATEWAY_CHARGE">
@@ -87,5 +79,5 @@
 <br>
 
 <div align="center">
-  <img src="assets/xp/taskbar.svg" width="840" alt="Windows XP Taskbar — start, Marce0c0.exe, Projects, Tech Stack, AWS Certs, Crew Radio">
+  <img src="assets/xp/taskbar.svg" width="840" alt="Windows XP Taskbar — start, Marce0c0.exe, Projects, Tech Stack, AWS Certs, Media Player">
 </div>

@@ -26,6 +26,7 @@ ROOT = Path(__file__).resolve().parent.parent
 HERO_SVG = ROOT / "assets" / "marce0c0.svg"
 DEFRAG_SVG = ROOT / "assets" / "xp" / "defrag.svg"
 OMIKUJI_SVG = ROOT / "assets" / "xp" / "omikuji.svg"
+TASKBAR_SVG = ROOT / "assets" / "xp" / "taskbar.svg"
 BOLIVIA_TZ = dt.timezone(dt.timedelta(hours=-4))
 
 FORTUNES = [
@@ -133,6 +134,15 @@ def update_hero_banner(stats: dict[str, int], now: dt.datetime) -> bool:
         )
     if updated != svg:
         HERO_SVG.write_text(updated, encoding="utf-8")
+        return True
+    return False
+
+
+def update_taskbar_year(now: dt.datetime) -> bool:
+    svg = TASKBAR_SVG.read_text(encoding="utf-8")
+    updated = re.sub(r"(BO · )\d{4}", rf"\g<1>{now.year}", svg)
+    if updated != svg:
+        TASKBAR_SVG.write_text(updated, encoding="utf-8")
         return True
     return False
 
@@ -670,6 +680,7 @@ def main() -> int:
     days, total_commits = fetch_contributions(USER)
 
     hero_changed = update_hero_banner(stats, now)
+    taskbar_changed = update_taskbar_year(now)
     defrag_xml = render_defrag_svg(days, total_commits, now)
     omikuji_xml = render_omikuji_svg(now)
 

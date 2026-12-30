@@ -1,0 +1,130 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="94" viewBox="0 249 840 94" role="img" aria-labelledby="title">
+
+  <title id="title">AWS Wrapped — Year-in-review recap for AWS UG Cochabamba</title>
+  <desc id="desc">Featured projects by Marce0c0: Drift 86 for Spicetify, Kiro Chaos 3D BGP network simulator, and AWS Wrapped for AWS User Group Cochabamba.</desc>
+  <defs>
+    <clipPath id="tc"><path d="M8,1 H832 A7,7 0 0 1 839,8 V30 H1 V8 A7,7 0 0 1 8,1 Z"/></clipPath>
+    <linearGradient id="luna" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#3D95FF"/><stop offset="8%" stop-color="#0D6DFF"/>
+      <stop offset="22%" stop-color="#0055EA"/><stop offset="78%" stop-color="#0054E3"/>
+      <stop offset="92%" stop-color="#0044CF"/><stop offset="100%" stop-color="#0035A6"/>
+    </linearGradient>
+    <linearGradient id="btnB" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#7EB5FF"/><stop offset="45%" stop-color="#276DF2"/><stop offset="100%" stop-color="#174EC6"/>
+    </linearGradient>
+    <linearGradient id="btnR" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F48A73"/><stop offset="45%" stop-color="#DF4224"/><stop offset="100%" stop-color="#B6210A"/>
+    </linearGradient>
+    <linearGradient id="go" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#7CE073"/><stop offset="50%" stop-color="#3BB137"/><stop offset="100%" stop-color="#248421"/>
+    </linearGradient>
+    <linearGradient id="fld-back" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F7C948"/><stop offset="100%" stop-color="#C9830B"/>
+    </linearGradient>
+    <linearGradient id="fld-front" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFEE99"/><stop offset="50%" stop-color="#F7BE36"/><stop offset="100%" stop-color="#D68A0E"/>
+    </linearGradient>
+    <clipPath id="thumb1"><rect x="26" y="72" width="76" height="76" rx="4"/></clipPath>
+    <clipPath id="thumb2"><rect x="26" y="166" width="76" height="76" rx="4"/></clipPath>
+    <clipPath id="thumb3"><rect x="26" y="260" width="76" height="76" rx="4"/></clipPath>
+    <style>
+      .xp { font-family: Tahoma, 'Segoe UI', Verdana, sans-serif; }
+      .mono { font-family: Consolas, 'Liberation Mono', monospace; }
+    </style>
+  </defs>
+
+  <path d="M8,0 H832 A8,8 0 0 1 840,8 V372 H0 V8 A8,8 0 0 1 8,0 Z" fill="#0054E3"/>
+  <path d="M8,0.5 H832 A7.5,7.5 0 0 1 839.5,8 V371.5 H0.5 V8 A7.5,7.5 0 0 1 8,0.5 Z" fill="none" stroke="#001E7A" stroke-width="1"/>
+  <g clip-path="url(#tc)">
+    <rect x="1" y="1" width="838" height="29" fill="url(#luna)"/>
+    <rect x="8" y="2" width="824" height="1" fill="#8CC4FF" opacity=".65"/>
+  </g>
+  <g transform="translate(9 6.5)">
+    <path d="M1.2,2.5 C1.2,1.5 1.9,.8 2.9,.8 H7.2 L9,2.8 H15.4 C16.3,2.8 17,3.5 17,4.4 V14.6 C17,15.4 16.3,16 15.4,16 H2.8 C1.9,16 1.2,15.4 1.2,14.6 Z" fill="url(#fld-back)" stroke="#6B4404" stroke-width=".9"/>
+    <rect x="3.2" y="3.8" width="11.8" height="5" rx=".7" fill="#FFFFFF"/>
+    <path d="M4.8,5.6 H12.6 M4.8,7.2 H10.2" stroke="#8AB0DB" stroke-width=".95" stroke-linecap="round"/>
+    <path d="M.5,6.4 H17.5 L16.2,15.8 H1.8 Z" fill="url(#fld-front)" stroke="#754A04" stroke-width=".9" stroke-linejoin="round"/>
+    <path d="M1.6,7.4 H16.3" stroke="#FFF9D6" stroke-width="1" opacity=".9"/>
+  </g>
+  <text class="xp" x="34" y="21" fill="#0A246A" font-size="13" font-weight="700">Project Garage — Featured Builds</text>
+  <text class="xp" x="33" y="20" fill="#FFFFFF" font-size="13" font-weight="700">Project Garage — Featured Builds</text>
+  <rect x="762" y="5" width="21" height="21" rx="3" fill="url(#btnB)" stroke="#FFFFFF" stroke-opacity=".82" stroke-width="1"/>
+  <path d="M767 20h8" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="square"/>
+  <rect x="786" y="5" width="21" height="21" rx="3" fill="url(#btnB)" stroke="#FFFFFF" stroke-opacity=".82" stroke-width="1"/>
+  <rect x="791" y="10" width="11" height="10" fill="none" stroke="#FFFFFF" stroke-width="1.6"/>
+  <path d="M791 11.2h11" stroke="#FFFFFF" stroke-width="2.4"/>
+  <rect x="810" y="5" width="21" height="21" rx="3" fill="url(#btnR)" stroke="#FFFFFF" stroke-opacity=".9" stroke-width="1"/>
+  <path d="M815.5 10.5l10 10m0-10l-10 10" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round"/>
+
+  <!-- XP Surface & Explorer Address Bar -->
+  <rect x="3" y="30" width="834" height="339" fill="#ECE9D8"/>
+  <path d="M3 30h834" stroke="#FFFFFF" stroke-width="1"/>
+  <g shape-rendering="crispEdges">
+    <text class="xp" x="12" y="45" fill="#555555" font-size="11">Address</text>
+    <rect x="59" y="33" width="747" height="17" fill="#FFFFFF" stroke="#7F9DB9" stroke-width="1"/>
+    <path d="M64 37h5l1 2h6v7H64z" fill="#F8D254" stroke="#8C640A" stroke-width="1"/>
+    <text class="xp" x="82" y="45" fill="#111111" font-size="11">C:\Users\Marce0c0\Projects\</text>
+    <rect x="810" y="33" width="21" height="17" rx="2" fill="url(#go)" stroke="#1E6B1B" stroke-width="1"/>
+    <path d="M817 38l6 3.5-6 3.5z" fill="#FFFFFF"/>
+    <path d="M3 54h834" stroke="#ACA899" stroke-width="1"/>
+    <path d="M3 55h834" stroke="#FFFFFF" stroke-width="1"/>
+  </g>
+
+  <!-- Main White XP Explorer Viewport -->
+  <rect x="12" y="61" width="816" height="282" fill="#FFFFFF" stroke="#7F9DB9" stroke-width="1"/>
+  <rect x="13" y="155" width="814" height="94" fill="#F5F8FD"/>
+  <path d="M13 155h814M13 249h814" stroke="#DDE4F0" stroke-width="1"/>
+
+  <!-- Row 1: Drift 86 -->
+  <rect x="25" y="71" width="78" height="78" rx="4" fill="#0E131F" stroke="#7F9DB9" stroke-width="1"/>
+  <rect x="118" y="74" width="60" height="16" rx="2" fill="#ECE9D8" stroke="#ACA899" stroke-width=".8"/>
+  <text class="mono" x="148" y="85.5" fill="#222222" font-size="9.5" font-weight="700" text-anchor="middle">STAGE 01</text>
+  <text class="xp" x="186" y="85.5" fill="#666666" font-size="10.5" font-weight="700">· TOKYO RUN</text>
+  <text class="xp" x="118" y="106" fill="#0046D5" font-size="14.5" font-weight="700">Drift 86</text>
+  <text class="xp" x="118" y="124" fill="#2B2B2B" font-size="11.5">Initial D AE86 drifting seekbar for Spicetify with dynamic physics, smoke, and Tokyo highway.</text>
+  <rect x="118" y="132" width="68" height="16" rx="3" fill="#E8F0FC" stroke="#9EB9E3" stroke-width=".8"/>
+  <text class="mono" x="152" y="143" fill="#0B3D91" font-size="9.5" text-anchor="middle">JavaScript</text>
+  <rect x="192" y="132" width="64" height="16" rx="3" fill="#E8F0FC" stroke="#9EB9E3" stroke-width=".8"/>
+  <text class="mono" x="224" y="143" fill="#0B3D91" font-size="9.5" text-anchor="middle">Spicetify</text>
+
+  <!-- Row 2: Kiro Chaos 3D -->
+  <rect x="25" y="165" width="78" height="78" rx="4" fill="#0E131F" stroke="#7F9DB9" stroke-width="1"/>
+  <rect x="118" y="168" width="60" height="16" rx="2" fill="#ECE9D8" stroke="#ACA899" stroke-width=".8"/>
+  <text class="mono" x="148" y="179.5" fill="#222222" font-size="9.5" font-weight="700" text-anchor="middle">STAGE 02</text>
+  <text class="xp" x="186" y="179.5" fill="#666666" font-size="10.5" font-weight="700">· NETWORK OPS</text>
+  <text class="xp" x="118" y="200" fill="#0046D5" font-size="14.5" font-weight="700">Kiro Chaos 3D</text>
+  <text class="xp" x="118" y="218" fill="#2B2B2B" font-size="11.5">Interactive 3D NOC simulator for submarine fiber cuts, Dijkstra BGP failover, and AWS geospatial repairs.</text>
+  <rect x="118" y="226" width="68" height="16" rx="3" fill="#E8F0FC" stroke="#9EB9E3" stroke-width=".8"/>
+  <text class="mono" x="152" y="237" fill="#0B3D91" font-size="9.5" text-anchor="middle">JavaScript</text>
+  <rect x="192" y="226" width="38" height="16" rx="3" fill="#FFF2DC" stroke="#E0A14A" stroke-width=".8"/>
+  <text class="mono" x="211" y="237" fill="#8C4800" font-size="9.5" font-weight="700" text-anchor="middle">AWS</text>
+  <rect x="236" y="226" width="38" height="16" rx="3" fill="#E6F5EA" stroke="#7FC28E" stroke-width=".8"/>
+  <text class="mono" x="255" y="237" fill="#186626" font-size="9.5" font-weight="700" text-anchor="middle">BGP</text>
+
+  <!-- Row 3: AWS Wrapped -->
+  <rect x="25" y="259" width="78" height="78" rx="4" fill="#0E131F" stroke="#7F9DB9" stroke-width="1"/>
+  <image href="data:image/webp;base64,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" x="26" y="260" width="76" height="76" clip-path="url(#thumb3)" preserveAspectRatio="xMidYMid slice"/>
+  <rect x="118" y="262" width="60" height="16" rx="2" fill="#ECE9D8" stroke="#ACA899" stroke-width=".8"/>
+  <text class="mono" x="148" y="273.5" fill="#222222" font-size="9.5" font-weight="700" text-anchor="middle">STAGE 03</text>
+  <text class="xp" x="186" y="273.5" fill="#666666" font-size="10.5" font-weight="700">· COMMUNITY RECAP</text>
+  <text class="xp" x="118" y="294" fill="#0046D5" font-size="14.5" font-weight="700">AWS Wrapped</text>
+  <text class="xp" x="118" y="312" fill="#2B2B2B" font-size="11.5">Year-in-review recap experience built for AWS User Group Cochabamba members.</text>
+  <rect x="118" y="320" width="68" height="16" rx="3" fill="#E8F0FC" stroke="#9EB9E3" stroke-width=".8"/>
+  <text class="mono" x="152" y="331" fill="#0B3D91" font-size="9.5" text-anchor="middle">TypeScript</text>
+  <rect x="192" y="320" width="90" height="16" rx="3" fill="#FFF2DC" stroke="#E0A14A" stroke-width=".8"/>
+  <text class="mono" x="237" y="331" fill="#8C4800" font-size="9.5" font-weight="700" text-anchor="middle">AWS Community</text>
+
+  <!-- XP Status Bar -->
+  <g shape-rendering="crispEdges">
+    <path d="M3 347h834" stroke="#ACA899" stroke-width="1"/>
+    <path d="M3 348h834" stroke="#FFFFFF" stroke-width="1"/>
+    <rect x="7" y="351" width="210" height="15" fill="none" stroke="#ACA899" stroke-width="1"/>
+    <text class="xp" x="14" y="362" fill="#222222" font-size="10.5">3 featured builds loaded</text>
+    <rect x="221" y="351" width="445" height="15" fill="none" stroke="#ACA899" stroke-width="1"/>
+    <text class="xp" x="229" y="362" fill="#222222" font-size="10.5">Spicetify · 3D BGP Simulator · AWS User Group Cochabamba</text>
+    <rect x="670" y="351" width="163" height="15" fill="none" stroke="#ACA899" stroke-width="1"/>
+    <text class="xp" x="678" y="362" fill="#222222" font-size="10.5">Local Disk (C:)</text>
+    <path d="M827 363h2v2h-2zm-4 0h2v2h-2zm-4 0h2v2h-2zm8-4h2v2h-2zm-4 0h2v2h-2zm4-4h2v2h-2z" fill="#8C897B"/>
+  </g>
+
+</svg>
