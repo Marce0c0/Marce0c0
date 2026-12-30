@@ -2,80 +2,168 @@
   <title id="title">Windows XP Taskbar — Marce0c0</title>
   <defs>
     <linearGradient id="xp-bar" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="#3168D5"/>
-      <stop offset="10%" stop-color="#4993E6"/>
-      <stop offset="22%" stop-color="#245EDC"/>
+      <stop offset="0%" stop-color="#3F82EA"/>
+      <stop offset="9%" stop-color="#5AA2FA"/>
+      <stop offset="18%" stop-color="#2663DE"/>
       <stop offset="86%" stop-color="#1E52C8"/>
-      <stop offset="100%" stop-color="#1941A5"/>
+      <stop offset="100%" stop-color="#153A99"/>
     </linearGradient>
     <linearGradient id="xp-start" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="#6DD168"/>
-      <stop offset="16%" stop-color="#44AE41"/>
-      <stop offset="78%" stop-color="#339431"/>
-      <stop offset="100%" stop-color="#237522"/>
+      <stop offset="0%" stop-color="#7EE078"/>
+      <stop offset="14%" stop-color="#4EBE4A"/>
+      <stop offset="52%" stop-color="#39A136"/>
+      <stop offset="88%" stop-color="#2D8B2B"/>
+      <stop offset="100%" stop-color="#1E6B1D"/>
     </linearGradient>
     <linearGradient id="xp-tray" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="#1898F0"/>
-      <stop offset="18%" stop-color="#1084E1"/>
-      <stop offset="85%" stop-color="#0C72CC"/>
-      <stop offset="100%" stop-color="#0A5EB2"/>
+      <stop offset="0%" stop-color="#25A6F8"/>
+      <stop offset="14%" stop-color="#1490EB"/>
+      <stop offset="86%" stop-color="#0D76D1"/>
+      <stop offset="100%" stop-color="#095CB0"/>
     </linearGradient>
     <linearGradient id="xp-tab" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="#538DF5"/>
-      <stop offset="50%" stop-color="#3A78EA"/>
-      <stop offset="100%" stop-color="#2962CE"/>
+      <stop offset="0%" stop-color="#649CF8"/>
+      <stop offset="18%" stop-color="#4683EE"/>
+      <stop offset="85%" stop-color="#316DE0"/>
+      <stop offset="100%" stop-color="#2457C2"/>
     </linearGradient>
     <linearGradient id="xp-tab-active" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="#1843A6"/>
-      <stop offset="100%" stop-color="#2052BF"/>
+      <stop offset="0%" stop-color="#143B99"/>
+      <stop offset="16%" stop-color="#1B4BB5"/>
+      <stop offset="100%" stop-color="#255CC9"/>
     </linearGradient>
+    <!-- Glossy XP icon gradients -->
+    <linearGradient id="win-r" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#FF7442"/><stop offset="100%" stop-color="#D92409"/></linearGradient>
+    <linearGradient id="win-g" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#A6E62E"/><stop offset="100%" stop-color="#539909"/></linearGradient>
+    <linearGradient id="win-b" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#4CC4FF"/><stop offset="100%" stop-color="#0068D6"/></linearGradient>
+    <linearGradient id="win-y" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#FFE64D"/><stop offset="100%" stop-color="#E89200"/></linearGradient>
+    <linearGradient id="fld-front" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#FFEB8A"/><stop offset="55%" stop-color="#F6BE36"/><stop offset="100%" stop-color="#D68A0E"/></linearGradient>
+    <linearGradient id="crt-bezel" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#F7F9FC"/><stop offset="100%" stop-color="#B9C2D1"/></linearGradient>
+    <linearGradient id="crt-screen" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#69CAFF"/><stop offset="65%" stop-color="#1C6FE0"/><stop offset="100%" stop-color="#0A3791"/></linearGradient>
+    <linearGradient id="aws-tile" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#2D3D52"/><stop offset="100%" stop-color="#121A26"/></linearGradient>
+    <linearGradient id="radio-orb" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#9DF58E"/><stop offset="55%" stop-color="#39B53B"/><stop offset="100%" stop-color="#187320"/></linearGradient>
+    <linearGradient id="spk-metal" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#FFFFFF"/><stop offset="55%" stop-color="#C9D3E3"/><stop offset="100%" stop-color="#7B889E"/></linearGradient>
   </defs>
+
   <!-- Main Luna Blue Taskbar -->
   <rect x="0" y="0" width="840" height="32" rx="3" fill="url(#xp-bar)"/>
+  <path d="M96,1 H718" stroke="#85BEFF" stroke-width="1" opacity=".55"/>
+
   <!-- Glossy Green Start Button -->
-  <path d="M0,3 A3,3 0 0 1 3,0 H92 Q102,16 92,32 H3 A3,3 0 0 1 0,29 Z" fill="url(#xp-start)"/>
-  <path d="M2,1 H90" stroke="#9DF299" stroke-width="1" opacity=".7"/>
-  <!-- 4-color pixel Windows flag -->
-  <g shape-rendering="crispEdges">
-    <rect x="11" y="8" width="6" height="6" fill="#F25022"/>
-    <rect x="18" y="8" width="6" height="6" fill="#7FBA00"/>
-    <rect x="11" y="15" width="6" height="6" fill="#00A4EF"/>
-    <rect x="18" y="15" width="6" height="6" fill="#FFB900"/>
+  <path d="M0,3 A3,3 0 0 1 3,0 H92 Q103,16 92,32 H3 A3,3 0 0 1 0,29 Z" fill="url(#xp-start)"/>
+  <path d="M2,1.5 H90" stroke="#B6FAAC" stroke-width="1.2" opacity=".75"/>
+  <path d="M92,0 Q103,16 92,32" fill="none" stroke="#185217" stroke-width="1.1" opacity=".65"/>
+
+  <!-- Authentic Waving 4-Pane Windows XP Flag -->
+  <g transform="translate(10 6.5)">
+    <g transform="translate(.7 .9)" opacity=".38" fill="#0B300A">
+      <path d="M1,2.2 C3.4,1 5.8,1.2 8.2,2.2 L6.9,8.4 C4.6,7.4 2.4,7.3 0,8.4 Z"/>
+      <path d="M9.6,2.7 C12,3.7 14.3,3.8 16.8,2.6 L15.5,8.8 C13.2,10 10.9,9.8 8.4,8.8 Z"/>
+      <path d="M-.3,9.7 C2.1,8.6 4.4,8.7 6.8,9.7 L5.5,15.9 C3.2,14.9 1,14.8 -1.4,15.9 Z"/>
+      <path d="M8.2,10.2 C10.6,11.2 12.9,11.3 15.4,10.1 L14.1,16.3 C11.8,17.5 9.5,17.3 7,16.3 Z"/>
+    </g>
+    <path d="M1.8,2.2 C4.2,1 6.6,1.2 9,2.2 L7.7,8.4 C5.4,7.4 3.2,7.3 .8,8.4 Z" fill="url(#win-r)" stroke="#8F1806" stroke-width=".45"/>
+    <path d="M10.4,2.7 C12.8,3.7 15.1,3.8 17.6,2.6 L16.3,8.8 C14,10 11.7,9.8 9.2,8.8 Z" fill="url(#win-g)" stroke="#336606" stroke-width=".45"/>
+    <path d="M.5,9.7 C2.9,8.6 5.2,8.7 7.6,9.7 L6.3,15.9 C4,14.9 1.8,14.8 -.6,15.9 Z" fill="url(#win-b)" stroke="#004494" stroke-width=".45"/>
+    <path d="M9,10.2 C11.4,11.2 13.7,11.3 16.2,10.1 L14.9,16.3 C12.6,17.5 10.3,17.3 7.8,16.3 Z" fill="url(#win-y)" stroke="#9C5D00" stroke-width=".45"/>
+    <!-- Subtle specular wave highlights -->
+    <path d="M2.2,3 C4.3,2.1 6.2,2.2 8.2,3" fill="none" stroke="#FFFFFF" stroke-width=".7" opacity=".6"/>
+    <path d="M10.9,3.5 C12.9,4.3 14.7,4.3 16.7,3.4" fill="none" stroke="#FFFFFF" stroke-width=".7" opacity=".55"/>
   </g>
-  <text x="32" y="22" fill="#184D17" font-family="Tahoma, Verdana, sans-serif" font-size="14" font-weight="700" font-style="italic">start</text>
-  <text x="31" y="21" fill="#FFFFFF" font-family="Tahoma, Verdana, sans-serif" font-size="14" font-weight="700" font-style="italic">start</text>
-  <!-- Open Taskbar Window Buttons -->
-  <rect x="106" y="4" width="118" height="24" rx="3" fill="url(#xp-tab-active)" stroke="#11317D" stroke-width="1"/>
-  <rect x="113" y="11" width="10" height="10" fill="#101828" stroke="#FFFFFF" stroke-width="1"/>
-  <rect x="115" y="14" width="5" height="2" fill="#7CE073"/>
-  <text x="128" y="20" fill="#FFFFFF" font-family="Tahoma, Verdana, sans-serif" font-size="11" font-weight="700">Marce0c0.exe</text>
+  <text x="34" y="22" fill="#144513" font-family="Tahoma, Verdana, sans-serif" font-size="14" font-weight="700" font-style="italic">start</text>
+  <text x="33" y="21" fill="#FFFFFF" font-family="Tahoma, Verdana, sans-serif" font-size="14" font-weight="700" font-style="italic">start</text>
 
-  <rect x="228" y="4" width="116" height="24" rx="3" fill="url(#xp-tab)" stroke="#1D4CB2" stroke-width="1"/>
-  <rect x="235" y="11" width="10" height="9" fill="#161E2E" stroke="#FF9900" stroke-width="1"/>
-  <text x="250" y="20" fill="#FFFFFF" font-family="Tahoma, Verdana, sans-serif" font-size="11">AWS Certs</text>
+  <!-- TAB 1: Active Marce0c0.exe (Mini Glossy Terminal Window) -->
+  <rect x="106" y="4" width="118" height="24" rx="3" fill="url(#xp-tab-active)" stroke="#0E2B70" stroke-width="1"/>
+  <path d="M108,5.2 H222" stroke="#3970DE" stroke-width=".8" opacity=".45"/>
+  <g transform="translate(112 8.5)">
+    <rect x="0" y="0" width="15" height="14" rx="1.8" fill="#111927" stroke="#A6C8FF" stroke-width=".9"/>
+    <rect x=".6" y=".6" width="13.8" height="3.4" rx="1" fill="#2A72F0"/>
+    <circle cx="12.6" cy="2.3" r=".8" fill="#FF6B57"/>
+    <path d="M2.6 7.4l2.4 1.8-2.4 1.8" fill="none" stroke="#5BF07A" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M6.8 11h4.6" stroke="#5BF07A" stroke-width="1.3" stroke-linecap="round"/>
+  </g>
+  <text x="132" y="20" fill="#0B2259" font-family="Tahoma, Verdana, sans-serif" font-size="11" font-weight="700">Marce0c0.exe</text>
+  <text x="131.5" y="19.5" fill="#FFFFFF" font-family="Tahoma, Verdana, sans-serif" font-size="11" font-weight="700">Marce0c0.exe</text>
 
-  <rect x="348" y="4" width="116" height="24" rx="3" fill="url(#xp-tab)" stroke="#1D4CB2" stroke-width="1"/>
-  <rect x="355" y="11" width="10" height="9" fill="#F8D254" stroke="#8C640A" stroke-width="1"/>
-  <text x="370" y="20" fill="#FFFFFF" font-family="Tahoma, Verdana, sans-serif" font-size="11">Projects</text>
+  <!-- TAB 2: Projects (Glossy XP Yellow Folder with Document) -->
+  <rect x="228" y="4" width="116" height="24" rx="3" fill="url(#xp-tab)" stroke="#1944A6" stroke-width="1"/>
+  <path d="M230,5.2 H342" stroke="#9AC2FF" stroke-width=".8" opacity=".6"/>
+  <g transform="translate(234 8.5)">
+    <path d="M1,2.2 C1,1.3 1.6,.8 2.4,.8 H6.2 L7.7,2.4 H13.2 C14,2.4 14.5,3 14.5,3.8 V12.5 C14.5,13.2 14,13.7 13.2,13.7 H2.3 C1.6,13.7 1,13.2 1,12.5 Z" fill="#D99416" stroke="#6E4604" stroke-width=".8"/>
+    <rect x="2.6" y="3.3" width="10.2" height="4.2" rx=".5" fill="#FFFFFF"/>
+    <path d="M4,4.8 H10.8" stroke="#7FA8D9" stroke-width=".9"/>
+    <path d="M.4,5.4 H14.8 L13.8,13.6 H1.4 Z" fill="url(#fld-front)" stroke="#7A4E04" stroke-width=".8" stroke-linejoin="round"/>
+    <path d="M1.3,6.3 H13.8" stroke="#FFF7CC" stroke-width=".9" opacity=".9"/>
+  </g>
+  <text x="254" y="20" fill="#103480" font-family="Tahoma, Verdana, sans-serif" font-size="11">Projects</text>
+  <text x="253.5" y="19.5" fill="#FFFFFF" font-family="Tahoma, Verdana, sans-serif" font-size="11">Projects</text>
 
-  <rect x="468" y="4" width="116" height="24" rx="3" fill="url(#xp-tab)" stroke="#1D4CB2" stroke-width="1"/>
-  <rect x="475" y="11" width="10" height="9" fill="#1C82E8" stroke="#D8D4C5" stroke-width="1"/>
-  <text x="490" y="20" fill="#FFFFFF" font-family="Tahoma, Verdana, sans-serif" font-size="11">Tech Stack</text>
+  <!-- TAB 3: Tech Stack (Classic XP CRT My Computer Monitor) -->
+  <rect x="348" y="4" width="116" height="24" rx="3" fill="url(#xp-tab)" stroke="#1944A6" stroke-width="1"/>
+  <path d="M350,5.2 H462" stroke="#9AC2FF" stroke-width=".8" opacity=".6"/>
+  <g transform="translate(354 8)">
+    <rect x=".6" y=".6" width="14.2" height="11" rx="1.6" fill="url(#crt-bezel)" stroke="#3E495C" stroke-width=".85"/>
+    <rect x="2.2" y="2.1" width="11" height="7.6" rx=".7" fill="url(#crt-screen)"/>
+    <path d="M2.2,8.1 Q6.5,6.1 13.2,8.4 V9.7 H2.2 Z" fill="#52C44B" opacity=".9"/>
+    <path d="M2.6,2.5 H8.2 L5.2,6.2 H2.6 Z" fill="#FFFFFF" opacity=".28"/>
+    <rect x="5.4" y="11.6" width="4.6" height="1.8" fill="#8C97AB"/>
+    <rect x="3.2" y="13.2" width="9" height="1.6" rx=".7" fill="#DCE3EE" stroke="#3E495C" stroke-width=".7"/>
+  </g>
+  <text x="374" y="20" fill="#103480" font-family="Tahoma, Verdana, sans-serif" font-size="11">Tech Stack</text>
+  <text x="373.5" y="19.5" fill="#FFFFFF" font-family="Tahoma, Verdana, sans-serif" font-size="11">Tech Stack</text>
 
-  <rect x="588" y="4" width="116" height="24" rx="3" fill="url(#xp-tab)" stroke="#1D4CB2" stroke-width="1"/>
-  <rect x="595" y="11" width="10" height="9" fill="#7CE073" stroke="#1E6B1B" stroke-width="1"/>
-  <text x="610" y="20" fill="#FFFFFF" font-family="Tahoma, Verdana, sans-serif" font-size="11">Crew Radio</text>
+  <!-- TAB 4: AWS Certs (Dark Navy Cloud Console + Orange AWS Smile) -->
+  <rect x="468" y="4" width="116" height="24" rx="3" fill="url(#xp-tab)" stroke="#1944A6" stroke-width="1"/>
+  <path d="M470,5.2 H582" stroke="#9AC2FF" stroke-width=".8" opacity=".6"/>
+  <g transform="translate(474 8.5)">
+    <rect x=".4" y=".4" width="14.6" height="13.6" rx="2.4" fill="url(#aws-tile)" stroke="#FF9900" stroke-width=".95"/>
+    <path d="M4.2,8.2 C3.1,8.2 2.4,7.5 2.4,6.5 C2.4,5.6 3.1,4.9 4.1,4.8 C4.5,3.5 5.7,2.7 7.1,2.7 C8.5,2.7 9.6,3.4 10,4.5 C11.3,4.4 12.4,5.3 12.4,6.5 C12.4,7.5 11.6,8.2 10.5,8.2 Z" fill="#F2F7FF"/>
+    <path d="M3.2,10.2 Q7.7,12.8 12.1,10.1" fill="none" stroke="#FF9900" stroke-width="1.4" stroke-linecap="round"/>
+    <path d="M10.7,9.7 L12.4,10 L11.7,11.6" fill="none" stroke="#FF9900" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <text x="494" y="20" fill="#103480" font-family="Tahoma, Verdana, sans-serif" font-size="11">AWS Certs</text>
+  <text x="493.5" y="19.5" fill="#FFFFFF" font-family="Tahoma, Verdana, sans-serif" font-size="11">AWS Certs</text>
+
+  <!-- TAB 5: Crew Radio (Glossy Green Audio/Media Orb + Sound Waves) -->
+  <rect x="588" y="4" width="116" height="24" rx="3" fill="url(#xp-tab)" stroke="#1944A6" stroke-width="1"/>
+  <path d="M590,5.2 H702" stroke="#9AC2FF" stroke-width=".8" opacity=".6"/>
+  <g transform="translate(594 8.5)">
+    <circle cx="7.4" cy="7.2" r="6.8" fill="url(#radio-orb)" stroke="#145919" stroke-width=".85"/>
+    <ellipse cx="7.4" cy="3.6" rx="4.2" ry="2.2" fill="#FFFFFF" opacity=".38"/>
+    <path d="M4.2,6.4 C6.2,5.6 8.8,5.8 10.6,7" fill="none" stroke="#FFFFFF" stroke-width="1.35" stroke-linecap="round"/>
+    <path d="M4.8,8.7 C6.4,8.1 8.4,8.3 9.9,9.2" fill="none" stroke="#FFFFFF" stroke-width="1.15" stroke-linecap="round"/>
+    <path d="M5.5,10.8 C6.7,10.4 8,10.5 9.1,11.2" fill="none" stroke="#FFFFFF" stroke-width="1" stroke-linecap="round"/>
+  </g>
+  <text x="614" y="20" fill="#103480" font-family="Tahoma, Verdana, sans-serif" font-size="11">Crew Radio</text>
+  <text x="613.5" y="19.5" fill="#FFFFFF" font-family="Tahoma, Verdana, sans-serif" font-size="11">Crew Radio</text>
 
   <!-- Right System Tray -->
-  <path d="M718,0 H837 A3,3 0 0 1 840,3 V29 A3,3 0 0 1 837,32 H718 Z" fill="url(#xp-tray)"/>
-  <path d="M718,0 V32" stroke="#094D98" stroke-width="1"/>
-  <path d="M719,0 V32" stroke="#36B2FF" stroke-width="1"/>
-  <!-- Tiny network & audio tray icons -->
-  <g shape-rendering="crispEdges">
-    <rect x="728" y="10" width="8" height="6" fill="#7CE073" stroke="#0A246A" stroke-width="1"/>
-    <rect x="733" y="15" width="8" height="6" fill="#A5E8FF" stroke="#0A246A" stroke-width="1"/>
-    <path d="M748 14h3l3-3v10l-3-3h-3z" fill="#ECE9D8"/>
-    <path d="M756 13v6" stroke="#A5E8FF" stroke-width="1.4"/>
+  <path d="M716,0 H837 A3,3 0 0 1 840,3 V29 A3,3 0 0 1 837,32 H716 Z" fill="url(#xp-tray)"/>
+  <path d="M716,0 V32" stroke="#084894" stroke-width="1.1"/>
+  <path d="M717.2,1 V31" stroke="#5BC4FF" stroke-width="1" opacity=".7"/>
+
+  <!-- Tray Icon 1: Authentic XP Dual Network Monitors -->
+  <g transform="translate(724 8)">
+    <!-- Back monitor -->
+    <rect x="0" y="0" width="9.5" height="7.6" rx="1" fill="#E3EAF5" stroke="#0A2B66" stroke-width=".8"/>
+    <rect x="1.3" y="1.3" width="6.9" height="4.8" fill="#5EF277"/>
+    <path d="M3,7.6 V9.2 H6.6 V7.6" fill="#B5C2D6"/>
+    <!-- Front monitor -->
+    <rect x="5" y="5.6" width="9.5" height="7.6" rx="1" fill="#F2F6FC" stroke="#0A2B66" stroke-width=".8"/>
+    <rect x="6.3" y="6.9" width="6.9" height="4.8" fill="#6BE4FF"/>
+    <path d="M8,13.2 V14.6 H11.6 V13.2" fill="#B5C2D6"/>
+    <path d="M1.2,10.2 H4.8" stroke="#0A2B66" stroke-width="1.1"/>
   </g>
-  <text x="768" y="20" fill="#FFFFFF" font-family="Tahoma, Verdana, sans-serif" font-size="11" font-weight="700">BO · 2026</text>
+
+  <!-- Tray Icon 2: Authentic XP Metallic Volume Speaker + Sound Arcs -->
+  <g transform="translate(744 8.5)">
+    <path d="M1,5.2 H4.2 L8.2,1.6 V13.2 L4.2,9.6 H1 Z" fill="url(#spk-metal)" stroke="#14376B" stroke-width=".85" stroke-linejoin="round"/>
+    <path d="M10.4,5.1 C11.5,6.2 11.5,8.6 10.4,9.7" fill="none" stroke="#E0F6FF" stroke-width="1.25" stroke-linecap="round"/>
+    <path d="M12.4,3.3 C14.3,5.2 14.3,9.6 12.4,11.5" fill="none" stroke="#9EE4FF" stroke-width="1.2" stroke-linecap="round"/>
+  </g>
+
+  <!-- System Tray Clock / Region -->
+  <text x="769" y="20.5" fill="#073D7A" font-family="Tahoma, Verdana, sans-serif" font-size="11" font-weight="700">BO · 2026</text>
+  <text x="768.5" y="20" fill="#FFFFFF" font-family="Tahoma, Verdana, sans-serif" font-size="11" font-weight="700">BO · 2026</text>
 </svg>

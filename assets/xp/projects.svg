@@ -19,6 +19,12 @@
     <linearGradient id="go" x1="0" y1="0" x2="0" y2="1">
       <stop offset="0%" stop-color="#7CE073"/><stop offset="50%" stop-color="#3BB137"/><stop offset="100%" stop-color="#248421"/>
     </linearGradient>
+    <linearGradient id="fld-back" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F7C948"/><stop offset="100%" stop-color="#C9830B"/>
+    </linearGradient>
+    <linearGradient id="fld-front" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFEE99"/><stop offset="50%" stop-color="#F7BE36"/><stop offset="100%" stop-color="#D68A0E"/>
+    </linearGradient>
   </defs>
   <path d="M8,0 H832 A8,8 0 0 1 840,8 V54 H0 V8 A8,8 0 0 1 8,0 Z" fill="#0054E3"/>
   <path d="M8,0.5 H832 A7.5,7.5 0 0 1 839.5,8 V53.5 H0.5 V8 A7.5,7.5 0 0 1 8,0.5 Z" fill="none" stroke="#001E7A" stroke-width="1"/>
@@ -26,11 +32,13 @@
     <rect x="1" y="1" width="838" height="29" fill="url(#luna)"/>
     <rect x="8" y="2" width="824" height="1" fill="#8CC4FF" opacity=".65"/>
   </g>
-  <!-- Classic XP yellow folder icon -->
-  <g shape-rendering="crispEdges">
-    <path d="M10 9h6l2 2h8v11H10z" fill="#F8D254" stroke="#8C640A" stroke-width="1"/>
-    <path d="M11 13h14v8H11z" fill="#FFDF6B"/>
-    <path d="M11 13h14" stroke="#FFF4B8" stroke-width="1"/>
+  <!-- Authentic glossy XP yellow folder icon with peeking sheet -->
+  <g transform="translate(9 6.5)">
+    <path d="M1.2,2.5 C1.2,1.5 1.9,.8 2.9,.8 H7.2 L9,2.8 H15.4 C16.3,2.8 17,3.5 17,4.4 V14.6 C17,15.4 16.3,16 15.4,16 H2.8 C1.9,16 1.2,15.4 1.2,14.6 Z" fill="url(#fld-back)" stroke="#6B4404" stroke-width=".9"/>
+    <rect x="3.2" y="3.8" width="11.8" height="5" rx=".7" fill="#FFFFFF"/>
+    <path d="M4.8,5.6 H12.6 M4.8,7.2 H10.2" stroke="#8AB0DB" stroke-width=".95" stroke-linecap="round"/>
+    <path d="M.5,6.4 H17.5 L16.2,15.8 H1.8 Z" fill="url(#fld-front)" stroke="#754A04" stroke-width=".9" stroke-linejoin="round"/>
+    <path d="M1.6,7.4 H16.3" stroke="#FFF9D6" stroke-width="1" opacity=".9"/>
   </g>
   <text x="34" y="21" fill="#0A246A" font-family="Tahoma, Verdana, sans-serif" font-size="13" font-weight="700">Project Garage — Proyectos del taller</text>
   <text x="33" y="20" fill="#FFFFFF" font-family="Tahoma, Verdana, sans-serif" font-size="13" font-weight="700">Project Garage — Proyectos del taller</text>
