@@ -226,7 +226,7 @@
     <text x="23" y="207">Sammy Marcelo Sivila Sanchez</text>
     <text x="23" y="231" font-size="16">Estudiante · Ing. de Sistemas / UPDS</text>
     <text x="23" y="255">Cochabamba, Bolivia</text>
-    <text x="23" y="283" fill="#fff3df" font-size="15.5" font-weight="700">AWS / serius stack, no boring code</text>
+    <text x="23" y="283" fill="#fff3df" font-size="15.5" font-weight="700">AWS / serious stack, no boring code</text>
   </g>
   <text class="ui handle" x="20" y="163" fill="#f2f2f2" font-weight="700" font-size="70" letter-spacing="-1">Marce0c0</text>
   <g class="ui" shape-rendering="crispEdges">
@@ -248,9 +248,9 @@
       <path d="M15 357h89v2H15zm95 0h89v2h-89zm95 0h89v2h-89zm95 0h89v2h-89z" fill="#ff7a28"/>
       <g fill="#a5d748" font-size="21" font-weight="700" text-anchor="middle">
         <text x="59.5" y="382">09</text>
-        <text x="154.5" y="382">08</text>
+        <text x="154.5" y="382">09</text>
         <text x="249.5" y="382">02</text>
-        <text x="344.5" y="382">03</text>
+        <text x="344.5" y="382">04</text>
       </g>
       <g fill="#c4bcb5" font-size="8.5" text-anchor="middle" letter-spacing=".45">
         <text x="59.5" y="394">PUBLIC REPOS</text>

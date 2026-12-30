@@ -7,7 +7,7 @@
   <path fill="#d9e64c" d="m12 11 5 5-5 5v-3l2-2-2-2zm7 8h4v2h-4z"/>
   <text x="34" y="21" fill="#171a12" font-family="monospace" font-size="15" font-weight="700">MARCE0C0.EXE</text>
   <g fill="#171a12">
-    <path d="M761 10h17v2h-17z"/>
+    <path d="M761 22h17v2h-17z"/>
     <path d="M787 8h17v16h-17zm2 2v12h13V10z" fill-rule="evenodd"/>
     <path d="m814 10 2-2 6 6 6-6 2 2-6 6 6 6-2 2-6-6-6 6-2-2 6-6z"/>
   </g>
