@@ -1,0 +1,143 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="284" viewBox="0 0 840 284" role="img" aria-labelledby="title desc">
+  <title id="title">Certificates.cpl — Networking, Security &amp; AI Badges</title>
+  <desc id="desc">5 additional verified credentials from Cisco Networking Academy and Microsoft Learn, plus direct link to Credly wallet.</desc>
+  <defs>
+    <clipPath id="tc"><path d="M8,1 H832 A7,7 0 0 1 839,8 V30 H1 V8 A7,7 0 0 1 8,1 Z"/></clipPath>
+    <linearGradient id="luna" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#3D95FF"/><stop offset="8%" stop-color="#0D6DFF"/>
+      <stop offset="22%" stop-color="#0055EA"/><stop offset="78%" stop-color="#0054E3"/>
+      <stop offset="92%" stop-color="#0044CF"/><stop offset="100%" stop-color="#0035A6"/>
+    </linearGradient>
+    <linearGradient id="btnB" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#7EB5FF"/><stop offset="45%" stop-color="#276DF2"/><stop offset="100%" stop-color="#174EC6"/>
+    </linearGradient>
+    <linearGradient id="btnR" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F48A73"/><stop offset="45%" stop-color="#DF4224"/><stop offset="100%" stop-color="#B6210A"/>
+    </linearGradient>
+    <linearGradient id="cert-paper" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFFDF7"/><stop offset="100%" stop-color="#E7DEC4"/>
+    </linearGradient>
+    <linearGradient id="cert-gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFE873"/><stop offset="60%" stop-color="#F0A51F"/><stop offset="100%" stop-color="#B86B09"/>
+    </linearGradient>
+    <linearGradient id="ms-shield" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#2894E8"/><stop offset="100%" stop-color="#0B4F99"/>
+    </linearGradient>
+    <linearGradient id="xp-credly" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF"/><stop offset="55%" stop-color="#F2EFE4"/><stop offset="100%" stop-color="#DCD7C7"/>
+    </linearGradient>
+    <linearGradient id="credly-pill" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FF9B38"/><stop offset="100%" stop-color="#E06200"/>
+    </linearGradient>
+    <style>
+      .xp { font-family: Tahoma, 'Segoe UI', Verdana, sans-serif; }
+    </style>
+  </defs>
+
+  <path d="M8,0 H832 A8,8 0 0 1 840,8 V284 H0 V8 A8,8 0 0 1 8,0 Z" fill="#0054E3"/>
+  <path d="M8,0.5 H832 A7.5,7.5 0 0 1 839.5,8 V283.5 H0.5 V8 A7.5,7.5 0 0 1 8,0.5 Z" fill="none" stroke="#001E7A" stroke-width="1"/>
+  <g clip-path="url(#tc)">
+    <rect x="1" y="1" width="838" height="29" fill="url(#luna)"/>
+    <rect x="8" y="2" width="824" height="1" fill="#8CC4FF" opacity=".65"/>
+  </g>
+  <g transform="translate(9 6.5)">
+    <rect x=".6" y="1.2" width="16.4" height="12.6" rx="1.4" fill="url(#cert-paper)" stroke="#6B5C33" stroke-width=".9"/>
+    <path d="M3,4.6 H11.8 M3,7.2 H10.2 M3,9.8 H8.4" stroke="#6E89AD" stroke-width="1.2" stroke-linecap="round"/>
+    <path d="M12.2,12.2 L11.4,17.2 L13.6,15.6 L15.8,17.2 L15,12.2 Z" fill="#D92F1A" stroke="#7A1508" stroke-width=".7" stroke-linejoin="round"/>
+    <circle cx="13.6" cy="10.4" r="3.4" fill="url(#cert-gold)" stroke="#7D4905" stroke-width=".85"/>
+    <circle cx="13.6" cy="10.4" r="1.6" fill="none" stroke="#FFF8CC" stroke-width=".7" opacity=".85"/>
+  </g>
+  <text class="xp" x="34" y="21" fill="#0A246A" font-size="13" font-weight="700">Certificates.cpl — Networking, Security &amp; AI Badges</text>
+  <text class="xp" x="33" y="20" fill="#FFFFFF" font-size="13" font-weight="700">Certificates.cpl — Networking, Security &amp; AI Badges</text>
+  <rect x="762" y="5" width="21" height="21" rx="3" fill="url(#btnB)" stroke="#FFFFFF" stroke-opacity=".82" stroke-width="1"/>
+  <path d="M767 20h8" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="square"/>
+  <rect x="786" y="5" width="21" height="21" rx="3" fill="url(#btnB)" stroke="#FFFFFF" stroke-opacity=".82" stroke-width="1"/>
+  <rect x="791" y="10" width="11" height="10" fill="none" stroke="#FFFFFF" stroke-width="1.6"/>
+  <path d="M791 11.2h11" stroke="#FFFFFF" stroke-width="2.4"/>
+  <rect x="810" y="5" width="21" height="21" rx="3" fill="url(#btnR)" stroke="#FFFFFF" stroke-opacity=".9" stroke-width="1"/>
+  <path d="M815.5 10.5l10 10m0-10l-10 10" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round"/>
+
+  <!-- XP Surface & Control Panel Bar -->
+  <rect x="3" y="30" width="834" height="251" fill="#ECE9D8"/>
+  <path d="M3 30h834" stroke="#FFFFFF" stroke-width="1"/>
+  <g shape-rendering="crispEdges">
+    <text class="xp" x="12" y="45" fill="#555555" font-size="11">Control Panel</text>
+    <text class="xp" x="86" y="45" fill="#888888" font-size="11">&gt;</text>
+    <text class="xp" x="99" y="45" fill="#111111" font-size="11" font-weight="700">Cisco Networking, Cybersecurity &amp; Microsoft AI</text>
+    <text class="xp" x="826" y="45" fill="#555555" font-size="10.5" text-anchor="end">5 verified credentials</text>
+    <path d="M3 53h834" stroke="#ACA899" stroke-width="1"/>
+    <path d="M3 54h834" stroke="#FFFFFF" stroke-width="1"/>
+  </g>
+
+  <!-- Main White Control Panel Area -->
+  <rect x="12" y="61" width="816" height="192" fill="#FFFFFF" stroke="#7F9DB9" stroke-width="1"/>
+
+  <!-- 5 Badge Cards evenly spaced across 792px (x=24..816) -->
+  <rect x="24" y="73" width="150" height="122" rx="4" fill="#F8FAFD" stroke="#D3DDEA" stroke-width="1"/>
+  <image href="data:image/webp;base64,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" x="67" y="83" width="64" height="64"/>
+  <text class="xp" x="99" y="166" fill="#111111" font-size="11" font-weight="700" text-anchor="middle">Cybersecurity</text>
+  <text class="xp" x="99" y="181" fill="#555555" font-size="10" text-anchor="middle">Cisco</text>
+
+  <rect x="184" y="73" width="150" height="122" rx="4" fill="#F8FAFD" stroke="#D3DDEA" stroke-width="1"/>
+  <image href="data:image/webp;base64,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" x="227" y="83" width="64" height="64"/>
+  <text class="xp" x="259" y="166" fill="#111111" font-size="11" font-weight="700" text-anchor="middle">Networking Basics</text>
+  <text class="xp" x="259" y="181" fill="#555555" font-size="10" text-anchor="middle">Cisco</text>
+
+  <rect x="344" y="73" width="150" height="122" rx="4" fill="#F8FAFD" stroke="#D3DDEA" stroke-width="1"/>
+  <image href="data:image/webp;base64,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" x="387" y="83" width="64" height="64"/>
+  <text class="xp" x="419" y="166" fill="#111111" font-size="11" font-weight="700" text-anchor="middle">AI Skills Fest '26</text>
+  <text class="xp" x="419" y="181" fill="#555555" font-size="10" text-anchor="middle">Microsoft</text>
+
+  <rect x="504" y="73" width="150" height="122" rx="4" fill="#F8FAFD" stroke="#D3DDEA" stroke-width="1"/>
+  <g transform="translate(551 87)">
+    <path d="M28,2 L52,11 V28 C52,43 41.5,52 28,56 C14.5,52 4,43 4,28 V11 Z" fill="url(#ms-shield)" stroke="#005A9E" stroke-width="1.6"/>
+    <path d="M28,6 L48,13.6 V28 C48,40.4 39.2,48 28,51.6 C16.8,48 8,40.4 8,28 V13.6 Z" fill="none" stroke="#99D6FF" stroke-width="1" opacity=".75"/>
+    <rect x="18" y="18" width="9" height="9" fill="#F25022"/>
+    <rect x="29" y="18" width="9" height="9" fill="#7FBA00"/>
+    <rect x="18" y="29" width="9" height="9" fill="#00A4EF"/>
+    <rect x="29" y="29" width="9" height="9" fill="#FFB900"/>
+  </g>
+  <text class="xp" x="579" y="166" fill="#111111" font-size="11" font-weight="700" text-anchor="middle">Foundry Agents</text>
+  <text class="xp" x="579" y="181" fill="#555555" font-size="10" text-anchor="middle">Microsoft Learn</text>
+
+  <rect x="664" y="73" width="150" height="122" rx="4" fill="#F8FAFD" stroke="#D3DDEA" stroke-width="1"/>
+  <g transform="translate(711 87)">
+    <path d="M28,2 L52,11 V28 C52,43 41.5,52 28,56 C14.5,52 4,43 4,28 V11 Z" fill="url(#ms-shield)" stroke="#005A9E" stroke-width="1.6"/>
+    <path d="M28,6 L48,13.6 V28 C48,40.4 39.2,48 28,51.6 C16.8,48 8,40.4 8,28 V13.6 Z" fill="none" stroke="#99D6FF" stroke-width="1" opacity=".75"/>
+    <rect x="18" y="18" width="9" height="9" fill="#F25022"/>
+    <rect x="29" y="18" width="9" height="9" fill="#7FBA00"/>
+    <rect x="18" y="29" width="9" height="9" fill="#00A4EF"/>
+    <rect x="29" y="29" width="9" height="9" fill="#FFB900"/>
+  </g>
+  <text class="xp" x="739" y="166" fill="#111111" font-size="11" font-weight="700" text-anchor="middle">AI Research Agents</text>
+  <text class="xp" x="739" y="181" fill="#555555" font-size="10" text-anchor="middle">Microsoft Learn</text>
+
+  <!-- Embedded XP Credly Callout Button inside the window -->
+  <g transform="translate(250 207)">
+    <rect x="1" y="1" width="338" height="34" rx="5" fill="url(#xp-credly)" stroke="#003C74" stroke-width="1.4"/>
+    <rect x="2.6" y="2.6" width="334.8" height="30.8" rx="3.8" fill="none" stroke="#8CC4FF" stroke-width="1.1"/>
+    <g transform="translate(12 7)">
+      <rect x="0" y="0" width="22" height="22" rx="4" fill="url(#credly-pill)" stroke="#9E4200" stroke-width="1"/>
+      <path d="M11 4.2l5.2 2.4v4.2c0 3.3-2.2 5.7-5.2 6.8-3-1.1-5.2-3.5-5.2-6.8V6.6z" fill="#FFF8EE"/>
+      <path d="M8.5 11.1l1.8 1.8 3.5-3.6" fill="none" stroke="#E06200" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <text class="xp" x="44" y="22.5" fill="#0B2252" font-size="12.5" font-weight="700">Open Verified Credly Profile (9 Badges)</text>
+    <g transform="translate(310 10)">
+      <circle cx="8" cy="8" r="8" fill="#3BB137" stroke="#1E6B1B" stroke-width="1"/>
+      <path d="M6.2 4.6L10.4 8l-4.2 3.4" fill="none" stroke="#FFFFFF" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+  </g>
+
+  <!-- XP Status Bar -->
+  <g shape-rendering="crispEdges">
+    <path d="M3 259h834" stroke="#ACA899" stroke-width="1"/>
+    <path d="M3 260h834" stroke="#FFFFFF" stroke-width="1"/>
+    <rect x="7" y="263" width="235" height="15" fill="none" stroke="#ACA899" stroke-width="1"/>
+    <text class="xp" x="14" y="274" fill="#222222" font-size="10.5">11 total (9 Credly + 2 MS Learn)</text>
+    <rect x="246" y="263" width="420" height="15" fill="none" stroke="#ACA899" stroke-width="1"/>
+    <text class="xp" x="254" y="274" fill="#222222" font-size="10.5">Cisco Networking Academy · Microsoft Learn · Credly</text>
+    <rect x="670" y="263" width="163" height="15" fill="none" stroke="#ACA899" stroke-width="1"/>
+    <text class="xp" x="678" y="274" fill="#222222" font-size="10.5">Credly Verified</text>
+    <path d="M827 275h2v2h-2zm-4 0h2v2h-2zm-4 0h2v2h-2zm8-4h2v2h-2zm-4 0h2v2h-2zm4-4h2v2h-2z" fill="#8C897B"/>
+  </g>
+</svg>

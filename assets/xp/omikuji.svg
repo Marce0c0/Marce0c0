@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="168" viewBox="0 0 520 168" role="img" aria-labelledby="title desc">
+  <title id="title">Omikuji.exe — Daily Japanese Dev Fortune (KICHI)</title>
+  <desc id="desc">吉 KICHI (Good Fortune): Steady commits beat midnight heroics every time. Keep your Docker images slim and your logs crisp. Lucky stack: Docker Compose + Rust.</desc>
+  <defs>
+    <clipPath id="tc"><path d="M8,1 H512 A7,7 0 0 1 519,8 V29 H1 V8 A7,7 0 0 1 8,1 Z"/></clipPath>
+    <linearGradient id="luna" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#3D95FF"/><stop offset="10%" stop-color="#0D6DFF"/>
+      <stop offset="25%" stop-color="#0055EA"/><stop offset="80%" stop-color="#0054E3"/>
+      <stop offset="100%" stop-color="#0035A6"/>
+    </linearGradient>
+    <linearGradient id="btnR" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F48A73"/><stop offset="45%" stop-color="#DF4224"/><stop offset="100%" stop-color="#B6210A"/>
+    </linearGradient>
+    <linearGradient id="xpbtn" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF"/><stop offset="82%" stop-color="#ECE9D8"/><stop offset="100%" stop-color="#D4CFC0"/>
+    </linearGradient>
+    <linearGradient id="hanko" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#E64632"/><stop offset="100%" stop-color="#B52112"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Authentic XP MessageBox outer frame -->
+  <path d="M8,0 H512 A8,8 0 0 1 520,8 V168 H0 V8 A8,8 0 0 1 8,0 Z" fill="#0054E3"/>
+  <path d="M8,0.5 H512 A7.5,7.5 0 0 1 519.5,8 V167.5 H0.5 V8 A7.5,7.5 0 0 1 8,0.5 Z" fill="none" stroke="#001E7A" stroke-width="1"/>
+  <g clip-path="url(#tc)">
+    <rect x="1" y="1" width="518" height="28" fill="url(#luna)"/>
+    <rect x="8" y="2" width="504" height="1" fill="#8CC4FF" opacity=".65"/>
+  </g>
+
+  <!-- Mini red Japanese Omikuji shrine icon in titlebar -->
+  <g transform="translate(10 6.5)">
+    <rect x=".5" y=".5" width="16" height="16" rx="2.5" fill="url(#hanko)" stroke="#FFF5E8" stroke-width=".9"/>
+    <text x="8.5" y="12.5" fill="#FFFDF7" font-family="'Yu Gothic', 'Meiryo', sans-serif" font-size="10.5" font-weight="700" text-anchor="middle">吉</text>
+  </g>
+
+  <text x="34" y="20.5" fill="#0A246A" font-family="Tahoma, Verdana, sans-serif" font-size="12.5" font-weight="700">Omikuji.exe — おみくじ · Daily Dev Fortune</text>
+  <text x="33" y="19.5" fill="#FFFFFF" font-family="Tahoma, Verdana, sans-serif" font-size="12.5" font-weight="700">Omikuji.exe — おみくじ · Daily Dev Fortune</text>
+
+  <!-- Close X button (authentic MessageBox only shows Close) -->
+  <rect x="491" y="5" width="21" height="20" rx="3" fill="url(#btnR)" stroke="#FFFFFF" stroke-opacity=".9" stroke-width="1"/>
+  <path d="M496.5 10l10 10m0-10l-10 10" stroke="#FFFFFF" stroke-width="2.1" stroke-linecap="round"/>
+
+  <!-- Dialog Body (#ECE9D8) -->
+  <rect x="3" y="29" width="514" height="136" fill="#ECE9D8"/>
+  <path d="M3 29h514" stroke="#FFFFFF" stroke-width="1"/>
+
+  <!-- Left: Traditional Japanese Vermilion Hanko Fortune Stamp -->
+  <g transform="translate(20 46)">
+    <rect x="0" y="0" width="54" height="62" rx="6" fill="#FFFDF5" stroke="#B52112" stroke-width="2.2"/>
+    <rect x="4" y="4" width="46" height="54" rx="3" fill="none" stroke="#E04B38" stroke-width="1" opacity=".7"/>
+    <text x="27" y="37" fill="#C42514" font-family="'Yu Gothic', 'Meiryo', 'MS Gothic', sans-serif" font-size="22" font-weight="700" text-anchor="middle">吉</text>
+    <text x="27" y="52" fill="#8C1D11" font-family="Tahoma, Verdana, sans-serif" font-size="8.5" font-weight="700" text-anchor="middle" letter-spacing=".4">KICHI</text>
+  </g>
+
+  <!-- Right: Fortune Text -->
+  <text x="90" y="59" fill="#0B2252" font-family="Tahoma, Verdana, sans-serif" font-size="13" font-weight="700">KICHI — Good Fortune</text>
+  <text x="500" y="59" fill="#666666" font-family="Tahoma, Verdana, sans-serif" font-size="10" text-anchor="end">2026-12-30 · BO</text>
+  <path d="M90 66h410" stroke="#D2CEBE" stroke-width="1"/>
+  <text x="90" y="84" fill="#1C1C1C" font-family="Tahoma, Verdana, sans-serif" font-size="11.5">Steady commits beat midnight heroics every time.</text>
+  <text x="90" y="101" fill="#333333" font-family="Tahoma, Verdana, sans-serif" font-size="11.5">Keep your Docker images slim and your logs crisp.</text>
+  <text x="90" y="119" fill="#555555" font-family="Tahoma, Verdana, sans-serif" font-size="10.5">Lucky Stack: <tspan fill="#0046B8" font-weight="700">Docker Compose + Rust</tspan></text>
+
+  <!-- Classic XP Default OK Button -->
+  <rect x="218" y="133" width="84" height="22" rx="3" fill="url(#xpbtn)" stroke="#003C74" stroke-width="1.2"/>
+  <rect x="219.5" y="134.5" width="81" height="19" rx="2" fill="none" stroke="#8CC4FF" stroke-width="1"/>
+  <text x="260" y="148" fill="#111111" font-family="Tahoma, Verdana, sans-serif" font-size="11.5" font-weight="700" text-anchor="middle">OK</text>
+</svg>

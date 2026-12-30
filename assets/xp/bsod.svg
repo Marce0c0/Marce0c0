@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="312" viewBox="0 0 840 312" role="img" aria-labelledby="title desc">
+  <title id="title">Windows XP BSOD — STOP: 0x00000AWS UNEXPECTED_NAT_GATEWAY_CHARGE</title>
+  <desc id="desc">Easter egg Windows XP Blue Screen of Death warning against rogue AWS NAT Gateways and protecting the $0.00 Free Tier budget.</desc>
+  <rect x="0" y="0" width="840" height="312" rx="4" fill="#0000AA"/>
+  <rect x="1.5" y="1.5" width="837" height="309" rx="3" fill="none" stroke="#3B5BDB" stroke-width="1" opacity=".45"/>
+  <g fill="#FFFFFF" font-family="'Lucida Console', Consolas, 'Liberation Mono', monospace" font-size="13.5">
+    <text x="28" y="38">A problem has been detected and your AWS Free Tier has been shut down to prevent</text>
+    <text x="28" y="56">damage to your wallet.</text>
+
+    <text x="28" y="88" font-weight="700" fill="#FFFF88">UNEXPECTED_NAT_GATEWAY_CHARGE</text>
+
+    <text x="28" y="120">If this is the first time you've seen this Stop error screen, terminate the</text>
+    <text x="28" y="138">rogue NAT Gateway immediately. If this screen appears again, follow these steps:</text>
+
+    <text x="28" y="168">Check us-east-2 for forgotten Elastic IPs, idle RDS Multi-AZ instances, or</text>
+    <text x="28" y="186">unattached EBS volumes. Enable AWS Budgets ($0.01 alert) and prefer serverless</text>
+    <text x="28" y="204">or local emulation before provisioning paid cloud infrastructure.</text>
+
+    <text x="28" y="234" fill="#B8D4FF">Technical information:</text>
+    <text x="28" y="254">*** STOP: 0x00000AWS (0x00000000, 0xF7A21C00, 0x00000000, 0xC0CHABAMBA)</text>
+    <text x="28" y="272">*** bgp_failover.sys - Address F7A21C00 base at F7A10000, DateStamp 20261230</text>
+
+    <text x="28" y="298" fill="#A8F0B4">Beginning dump of Free Tier memory... OK ($0.00). Press Ctrl+Alt+Del to hire Marce0c0.</text>
+  </g>
+</svg>
