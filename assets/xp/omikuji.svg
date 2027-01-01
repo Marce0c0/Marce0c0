@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="520" height="168" viewBox="0 0 520 168" role="img" aria-labelledby="title desc">
-  <title id="title">Omikuji.exe — Daily Japanese Dev Fortune (SHOKICHI)</title>
-  <desc id="desc">小吉 SHOKICHI (Small Blessing): Watch out for stray NAT Gateways and unused EBS volumes. Small cleanup today saves big headaches tomorrow. Lucky stack: AWS Budgets + S3 Lifecycle.</desc>
+  <title id="title">Omikuji.exe — Daily Japanese Dev Fortune (KICHI)</title>
+  <desc id="desc">吉 KICHI (Good Fortune): Warm engine on the VTZ250H, cool temps on the CPU. Take a short break, then squash that stubborn bug. Lucky stack: PostgreSQL + Prisma.</desc>
   <defs>
     <clipPath id="tc"><path d="M8,1 H512 A7,7 0 0 1 519,8 V29 H1 V8 A7,7 0 0 1 8,1 Z"/></clipPath>
     <linearGradient id="luna" x1="0" y1="0" x2="0" y2="1">
@@ -48,17 +48,17 @@
   <g transform="translate(20 46)">
     <rect x="0" y="0" width="54" height="62" rx="6" fill="#FFFDF5" stroke="#B52112" stroke-width="2.2"/>
     <rect x="4" y="4" width="46" height="54" rx="3" fill="none" stroke="#E04B38" stroke-width="1" opacity=".7"/>
-    <text x="27" y="37" fill="#C42514" font-family="'Yu Gothic', 'Meiryo', 'MS Gothic', sans-serif" font-size="22" font-weight="700" text-anchor="middle">小吉</text>
-    <text x="27" y="52" fill="#8C1D11" font-family="Tahoma, Verdana, sans-serif" font-size="8.5" font-weight="700" text-anchor="middle" letter-spacing=".4">SHOKICHI</text>
+    <text x="27" y="37" fill="#C42514" font-family="'Yu Gothic', 'Meiryo', 'MS Gothic', sans-serif" font-size="22" font-weight="700" text-anchor="middle">吉</text>
+    <text x="27" y="52" fill="#8C1D11" font-family="Tahoma, Verdana, sans-serif" font-size="8.5" font-weight="700" text-anchor="middle" letter-spacing=".4">KICHI</text>
   </g>
 
   <!-- Right: Fortune Text -->
-  <text x="90" y="59" fill="#0B2252" font-family="Tahoma, Verdana, sans-serif" font-size="13" font-weight="700">SHOKICHI — Small Blessing</text>
-  <text x="500" y="59" fill="#666666" font-family="Tahoma, Verdana, sans-serif" font-size="10" text-anchor="end">2026-12-31 · BO</text>
+  <text x="90" y="59" fill="#0B2252" font-family="Tahoma, Verdana, sans-serif" font-size="13" font-weight="700">KICHI — Good Fortune</text>
+  <text x="500" y="59" fill="#666666" font-family="Tahoma, Verdana, sans-serif" font-size="10" text-anchor="end">2027-01-01 · BO</text>
   <path d="M90 66h410" stroke="#D2CEBE" stroke-width="1"/>
-  <text x="90" y="84" fill="#1C1C1C" font-family="Tahoma, Verdana, sans-serif" font-size="11.5">Watch out for stray NAT Gateways and unused EBS volumes.</text>
-  <text x="90" y="101" fill="#333333" font-family="Tahoma, Verdana, sans-serif" font-size="11.5">Small cleanup today saves big headaches tomorrow.</text>
-  <text x="90" y="119" fill="#555555" font-family="Tahoma, Verdana, sans-serif" font-size="10.5">Lucky Stack: <tspan fill="#0046B8" font-weight="700">AWS Budgets + S3 Lifecycle</tspan></text>
+  <text x="90" y="84" fill="#1C1C1C" font-family="Tahoma, Verdana, sans-serif" font-size="11.5">Warm engine on the VTZ250H, cool temps on the CPU.</text>
+  <text x="90" y="101" fill="#333333" font-family="Tahoma, Verdana, sans-serif" font-size="11.5">Take a short break, then squash that stubborn bug.</text>
+  <text x="90" y="119" fill="#555555" font-family="Tahoma, Verdana, sans-serif" font-size="10.5">Lucky Stack: <tspan fill="#0046B8" font-weight="700">PostgreSQL + Prisma</tspan></text>
 
   <!-- Classic XP Default OK Button -->
   <rect x="218" y="133" width="84" height="22" rx="3" fill="url(#xpbtn)" stroke="#003C74" stroke-width="1.2"/>
