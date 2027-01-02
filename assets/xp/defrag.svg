@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="840" height="258" viewBox="0 0 840 258" role="img" aria-labelledby="title desc">
   <title id="title">Disk Defragmenter — C:\Marce0c0\commits (dfrg.msc)</title>
-  <desc id="desc">Windows XP Disk Defragmenter visualizing 575 real GitHub contributions over the last year (69 active days, longest streak 8 days).</desc>
+  <desc id="desc">Windows XP Disk Defragmenter visualizing 576 real GitHub contributions over the last year (70 active days, longest streak 8 days).</desc>
   <defs>
     <clipPath id="tc"><path d="M8,1 H832 A7,7 0 0 1 839,8 V30 H1 V8 A7,7 0 0 1 8,1 Z"/></clipPath>
     <clipPath id="after-bar-clip"><rect x="24" y="173" width="792" height="26"/></clipPath>
@@ -102,8 +102,8 @@
   <g class="xp" font-size="11" font-weight="700" fill="#FFFFFF">
     <text x="24" y="95">(C:) Marce0c0</text>
     <text x="200" y="95">GITFS</text>
-    <text x="312" y="95">575 commits</text>
-    <text x="444" y="95">69 / 370 (19%)</text>
+    <text x="312" y="95">576 commits</text>
+    <text x="444" y="95">70 / 371 (19%)</text>
     <text x="568" y="95">8 days</text>
     <text x="700" y="95">81% idle</text>
   </g>
@@ -112,43 +112,42 @@
   <text class="xp" x="24" y="116" fill="#222222" font-size="11">Estimated disk usage before defragmentation (chronological GitHub activity):</text>
   <rect x="23" y="120" width="794" height="28" fill="#FFFFFF" stroke="#7F9DB9" stroke-width="1"/>
   <g shape-rendering="crispEdges">
-    <rect x="344.0" y="121" width="20.0" height="26" fill="#1F6FEB"/>
-    <rect x="404.0" y="121" width="4.0" height="26" fill="#1F6FEB"/>
+    <rect x="344.0" y="121" width="16.0" height="26" fill="#1F6FEB"/>
+    <rect x="400.0" y="121" width="4.0" height="26" fill="#1F6FEB"/>
     <rect x="420.0" y="121" width="8.0" height="26" fill="#1F6FEB"/>
     <rect x="444.0" y="121" width="4.0" height="26" fill="#1F6FEB"/>
-    <rect x="544.0" y="121" width="12.0" height="26" fill="#1F6FEB"/>
-    <rect x="568.0" y="121" width="4.0" height="26" fill="#1F6FEB"/>
-    <rect x="576.0" y="121" width="4.0" height="26" fill="#1F6FEB"/>
-    <rect x="592.0" y="121" width="16.0" height="26" fill="#1F6FEB"/>
+    <rect x="540.0" y="121" width="12.0" height="26" fill="#1F6FEB"/>
+    <rect x="568.0" y="121" width="12.0" height="26" fill="#1F6FEB"/>
+    <rect x="588.0" y="121" width="4.0" height="26" fill="#1F6FEB"/>
+    <rect x="596.0" y="121" width="16.0" height="26" fill="#1F6FEB"/>
     <rect x="612.0" y="121" width="4.0" height="26" fill="#D92B2B"/>
     <rect x="620.0" y="121" width="4.0" height="26" fill="#1F6FEB"/>
-    <rect x="632.0" y="121" width="8.0" height="26" fill="#1F6FEB"/>
-    <rect x="644.0" y="121" width="8.0" height="26" fill="#1F6FEB"/>
-    <rect x="652.0" y="121" width="12.0" height="26" fill="#D92B2B"/>
-    <rect x="664.0" y="121" width="4.0" height="26" fill="#1F6FEB"/>
-    <rect x="668.0" y="121" width="4.0" height="26" fill="#D92B2B"/>
+    <rect x="632.0" y="121" width="4.0" height="26" fill="#1F6FEB"/>
+    <rect x="640.0" y="121" width="12.0" height="26" fill="#1F6FEB"/>
+    <rect x="652.0" y="121" width="20.0" height="26" fill="#D92B2B"/>
     <rect x="672.0" y="121" width="8.0" height="26" fill="#1F6FEB"/>
     <rect x="684.0" y="121" width="8.0" height="26" fill="#1F6FEB"/>
-    <rect x="700.0" y="121" width="16.0" height="26" fill="#2FA839"/>
-    <rect x="720.0" y="121" width="4.0" height="26" fill="#1F6FEB"/>
-    <rect x="732.0" y="121" width="4.0" height="26" fill="#D92B2B"/>
-    <rect x="756.0" y="121" width="4.0" height="26" fill="#1F6FEB"/>
-    <rect x="764.0" y="121" width="20.0" height="26" fill="#1F6FEB"/>
+    <rect x="696.0" y="121" width="20.0" height="26" fill="#2FA839"/>
+    <rect x="716.0" y="121" width="4.0" height="26" fill="#1F6FEB"/>
+    <rect x="728.0" y="121" width="4.0" height="26" fill="#D92B2B"/>
+    <rect x="732.0" y="121" width="4.0" height="26" fill="#1F6FEB"/>
+    <rect x="752.0" y="121" width="4.0" height="26" fill="#1F6FEB"/>
+    <rect x="764.0" y="121" width="16.0" height="26" fill="#1F6FEB"/>
+    <rect x="784.0" y="121" width="4.0" height="26" fill="#1F6FEB"/>
     <rect x="788.0" y="121" width="4.0" height="26" fill="#D92B2B"/>
     <rect x="792.0" y="121" width="4.0" height="26" fill="#1F6FEB"/>
     <rect x="796.0" y="121" width="4.0" height="26" fill="#D92B2B"/>
-    <rect x="800.0" y="121" width="4.0" height="26" fill="#1F6FEB"/>
-    <rect x="808.0" y="121" width="4.0" height="26" fill="#1F6FEB"/>
+    <rect x="808.0" y="121" width="8.0" height="26" fill="#1F6FEB"/>
   </g>
   <path d="M24 121h792" stroke="#000000" stroke-opacity=".12" stroke-width="1"/>
 
   <!-- Map 2: After Defragmentation (Compacted clusters + subtle moving scan head) -->
-  <text class="xp" x="24" y="168" fill="#222222" font-size="11">Estimated disk usage after defragmentation (compacted clusters — 16% peak bursts):</text>
+  <text class="xp" x="24" y="168" fill="#222222" font-size="11">Estimated disk usage after defragmentation (compacted clusters — 17% peak bursts):</text>
   <rect x="23" y="172" width="794" height="28" fill="#FFFFFF" stroke="#7F9DB9" stroke-width="1"/>
   <g shape-rendering="crispEdges">
-    <rect x="24.0" y="173" width="16.0" height="26" fill="#2FA839"/>
-    <rect x="40.0" y="173" width="152.0" height="26" fill="#1F6FEB"/>
-    <rect x="192.0" y="173" width="32.0" height="26" fill="#D92B2B"/>
+    <rect x="24.0" y="173" width="20.0" height="26" fill="#2FA839"/>
+    <rect x="44.0" y="173" width="156.0" height="26" fill="#1F6FEB"/>
+    <rect x="200.0" y="173" width="36.0" height="26" fill="#D92B2B"/>
   </g>
   <g clip-path="url(#after-bar-clip)">
     <rect class="defrag-head" x="24" y="173" width="36" height="26" fill="url(#scan-beam)"/>
@@ -177,7 +176,7 @@
     <rect x="351" y="235" width="320" height="16" fill="none" stroke="#ACA899" stroke-width="1"/>
     <text class="xp" x="359" y="246.5" fill="#222222" font-size="10.5">Auto-synced via GitHub Actions ($0.00 public runner)</text>
     <rect x="675" y="235" width="158" height="16" fill="none" stroke="#ACA899" stroke-width="1"/>
-    <text class="xp" x="683" y="246.5" fill="#222222" font-size="10.5">Synced: 2027-01-01</text>
+    <text class="xp" x="683" y="246.5" fill="#222222" font-size="10.5">Synced: 2027-01-02</text>
     <path d="M827 248h2v2h-2zm-4 0h2v2h-2zm-4 0h2v2h-2zm8-4h2v2h-2zm-4 0h2v2h-2zm4-4h2v2h-2z" fill="#8C897B"/>
   </g>
 </svg>
